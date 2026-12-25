@@ -1,0 +1,14 @@
+{
+    "training_images": 3753,
+    "validation_images": 927,
+    "field_test_images": 360,
+    "selected_validation_accuracy": 0.9449838399887085,
+    "field_accuracy": 0.5027777552604675,
+    "correct_predictions": 181,
+    "incorrect_predictions": 179,
+    "class_names": [
+        "Early Blight",
+        "Late Blight",
+        "Septoria Leaf Spot"
+    ]
+}

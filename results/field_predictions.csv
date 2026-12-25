@@ -1,0 +1,361 @@
+image,disease,label,actual,predicted,confidence,correct
+/content/Dataset/Field_Test/Tomato_Early_Blight/100_46341_aug_5aug62.jpg,Early Blight,0,Early Blight,Late Blight,0.6813598,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/100_46341_aug_6aug64.jpg,Early Blight,0,Early Blight,Late Blight,0.5756123,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/100_46341_aug_7aug57.jpg,Early Blight,0,Early Blight,Late Blight,0.5756123,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/100_46341_aug_8aug66.jpg,Early Blight,0,Early Blight,Early Blight,0.52445817,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/100_46341_aug_9aug65.jpg,Early Blight,0,Early Blight,Late Blight,0.91805005,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/100_46341aug1.jpg,Early Blight,0,Early Blight,Late Blight,0.650113,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454500663_aug_20aug39.jpg,Early Blight,0,Early Blight,Early Blight,0.99772304,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454500663_aug_21aug35.jpg,Early Blight,0,Early Blight,Early Blight,0.992782,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454500663_aug_22aug51.jpg,Early Blight,0,Early Blight,Early Blight,0.9917754,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454500663_aug_23aug33.jpg,Early Blight,0,Early Blight,Early Blight,0.99772304,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454500663_aug_24aug50.jpg,Early Blight,0,Early Blight,Early Blight,0.9997371,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454500663aug4.jpg,Early Blight,0,Early Blight,Early Blight,0.9986953,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/1723454507240aug20.jpg,Early Blight,0,Early Blight,Late Blight,0.9385623,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/EB_(981)_aug_65aug107.jpg,Early Blight,0,Early Blight,Late Blight,0.9997975,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/EB_(981)_aug_66aug102.jpg,Early Blight,0,Early Blight,Late Blight,0.9756134,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/EB_(981)_aug_67aug101.jpg,Early Blight,0,Early Blight,Late Blight,0.9966264,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/EB_(981)_aug_68aug95.jpg,Early Blight,0,Early Blight,Late Blight,0.99831104,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/EB_(981)_aug_69aug97.jpg,Early Blight,0,Early Blight,Late Blight,0.9878691,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/EB_(981)aug13.jpg,Early Blight,0,Early Blight,Late Blight,0.9999182,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Early-blight-660x440_aug_0aug61.jpg,Early Blight,0,Early Blight,Early Blight,0.99977857,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Early-blight-660x440_aug_1aug59.jpg,Early Blight,0,Early Blight,Early Blight,0.99999356,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Early-blight-660x440_aug_2aug63.jpg,Early Blight,0,Early Blight,Early Blight,0.9993893,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Early-blight-660x440_aug_3aug60.jpg,Early Blight,0,Early Blight,Early Blight,0.99987054,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Early-blight-660x440_aug_4aug58.jpg,Early Blight,0,Early Blight,Early Blight,0.9991061,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Early-blight-660x440aug0.jpg,Early Blight,0,Early Blight,Early Blight,0.9999224,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls42_change_180_aug_70aug100.jpg,Early Blight,0,Early Blight,Late Blight,0.5774248,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls42_change_180_aug_71aug109.jpg,Early Blight,0,Early Blight,Late Blight,0.62572074,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls42_change_180_aug_72aug104.jpg,Early Blight,0,Early Blight,Late Blight,0.94481945,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls42_change_180_aug_73aug94.jpg,Early Blight,0,Early Blight,Late Blight,0.59434086,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls42_change_180_aug_74aug108.jpg,Early Blight,0,Early Blight,Late Blight,0.8358376,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls42_change_180aug14.jpg,Early Blight,0,Early Blight,Early Blight,0.80340195,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_aug_60aug93.jpg,Early Blight,0,Early Blight,Late Blight,0.58121586,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_aug_61aug98.jpg,Early Blight,0,Early Blight,Late Blight,0.6219614,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_aug_62aug91.jpg,Early Blight,0,Early Blight,Late Blight,0.66114444,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_aug_63aug110.jpg,Early Blight,0,Early Blight,Late Blight,0.9407356,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_aug_64aug105.jpg,Early Blight,0,Early Blight,Early Blight,0.72278845,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_vertical_aug_25aug37.jpg,Early Blight,0,Early Blight,Late Blight,0.8893702,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_vertical_aug_26aug41.jpg,Early Blight,0,Early Blight,Late Blight,0.8376613,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_vertical_aug_27aug40.jpg,Early Blight,0,Early Blight,Late Blight,0.9920133,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_vertical_aug_28aug36.jpg,Early Blight,0,Early Blight,Late Blight,0.94516367,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_vertical_aug_29aug42.jpg,Early Blight,0,Early Blight,Late Blight,0.5908089,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirror_verticalaug5.jpg,Early Blight,0,Early Blight,Late Blight,0.9194397,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/Gls4_mirroraug12.jpg,Early Blight,0,Early Blight,Early Blight,0.921665,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG-20240812-WA0445_aug_40aug23.jpg,Early Blight,0,Early Blight,Late Blight,0.9321676,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG-20240812-WA0445_aug_41aug28.jpg,Early Blight,0,Early Blight,Late Blight,0.5361825,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG-20240812-WA0445_aug_42aug21.jpg,Early Blight,0,Early Blight,Early Blight,0.8004487,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG-20240812-WA0445_aug_43aug24.jpg,Early Blight,0,Early Blight,Early Blight,0.96473587,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG-20240812-WA0445_aug_44aug22.jpg,Early Blight,0,Early Blight,Early Blight,0.9984863,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG-20240812-WA0445aug8.jpg,Early Blight,0,Early Blight,Early Blight,0.98999465,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG20240812111749_aug_90aug80.jpg,Early Blight,0,Early Blight,Early Blight,0.9056245,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG20240812111749_aug_91aug77.jpg,Early Blight,0,Early Blight,Early Blight,0.8037369,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG20240812111749_aug_92aug73.jpg,Early Blight,0,Early Blight,Late Blight,0.9969062,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG20240812111749_aug_93aug71.jpg,Early Blight,0,Early Blight,Late Blight,0.9985177,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG20240812111749_aug_94aug74.jpg,Early Blight,0,Early Blight,Early Blight,0.96809375,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG20240812111749aug18.jpg,Early Blight,0,Early Blight,Early Blight,0.94528794,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155150_aug_30aug34.jpg,Early Blight,0,Early Blight,Late Blight,0.9884637,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155150_aug_31aug43.jpg,Early Blight,0,Early Blight,Late Blight,0.7210689,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155150_aug_32aug44.jpg,Early Blight,0,Early Blight,Late Blight,0.9594176,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155150_aug_33aug38.jpg,Early Blight,0,Early Blight,Late Blight,0.9913731,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155150_aug_34aug32.jpg,Early Blight,0,Early Blight,Late Blight,0.93711674,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155150aug6.jpg,Early Blight,0,Early Blight,Late Blight,0.8533045,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155153_aug_85aug72.jpg,Early Blight,0,Early Blight,Late Blight,0.9454878,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155153_aug_86aug78.jpg,Early Blight,0,Early Blight,Late Blight,0.9925493,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155153_aug_87aug76.jpg,Early Blight,0,Early Blight,Late Blight,0.8785902,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155153_aug_88aug79.jpg,Early Blight,0,Early Blight,Late Blight,0.9699996,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155153_aug_89aug75.jpg,Early Blight,0,Early Blight,Late Blight,0.9146772,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155153aug17.jpg,Early Blight,0,Early Blight,Late Blight,0.98096424,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155207_aug_10aug47.jpg,Early Blight,0,Early Blight,Late Blight,0.989794,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155207_aug_11aug56.jpg,Early Blight,0,Early Blight,Late Blight,0.991482,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155207_aug_12aug45.jpg,Early Blight,0,Early Blight,Late Blight,0.98537385,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155207_aug_13aug48.jpg,Early Blight,0,Early Blight,Late Blight,0.972706,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155207_aug_14aug49.jpg,Early Blight,0,Early Blight,Late Blight,0.9887777,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155207aug2.jpg,Early Blight,0,Early Blight,Late Blight,0.97998124,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155305_aug_35aug25.jpg,Early Blight,0,Early Blight,Late Blight,0.9908806,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155305_aug_36aug27.jpg,Early Blight,0,Early Blight,Late Blight,0.9995296,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155305_aug_37aug29.jpg,Early Blight,0,Early Blight,Late Blight,0.98410046,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155305_aug_38aug31.jpg,Early Blight,0,Early Blight,Late Blight,0.9988399,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155305_aug_39aug26.jpg,Early Blight,0,Early Blight,Late Blight,0.9270304,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155305aug7.jpg,Early Blight,0,Early Blight,Late Blight,0.9974866,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155853_aug_55aug106.jpg,Early Blight,0,Early Blight,Late Blight,0.9850611,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155853_aug_56aug92.jpg,Early Blight,0,Early Blight,Late Blight,0.996729,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155853_aug_57aug96.jpg,Early Blight,0,Early Blight,Late Blight,0.9950293,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155853_aug_58aug103.jpg,Early Blight,0,Early Blight,Late Blight,0.93953717,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155853_aug_59aug99.jpg,Early Blight,0,Early Blight,Late Blight,0.9953343,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_155853aug11.jpg,Early Blight,0,Early Blight,Early Blight,0.5178585,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160046_aug_95aug70.jpg,Early Blight,0,Early Blight,Early Blight,0.67680657,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160046_aug_96aug69.jpg,Early Blight,0,Early Blight,Early Blight,0.53625494,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160046_aug_97aug67.jpg,Early Blight,0,Early Blight,Early Blight,0.6369383,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160046_aug_98aug68.jpg,Early Blight,0,Early Blight,Late Blight,0.5010501,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160046aug19.jpg,Early Blight,0,Early Blight,Early Blight,0.61612165,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160055_aug_15aug53.jpg,Early Blight,0,Early Blight,Early Blight,0.6199012,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160055_aug_16aug55.jpg,Early Blight,0,Early Blight,Early Blight,0.98147935,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160055_aug_17aug46.jpg,Early Blight,0,Early Blight,Early Blight,0.9318735,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160055_aug_18aug54.jpg,Early Blight,0,Early Blight,Early Blight,0.7139617,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160055_aug_19aug52.jpg,Early Blight,0,Early Blight,Early Blight,0.99508506,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160055aug3.jpg,Early Blight,0,Early Blight,Late Blight,0.93269867,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160217_aug_75aug82.jpg,Early Blight,0,Early Blight,Early Blight,0.9581316,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160217_aug_76aug83.jpg,Early Blight,0,Early Blight,Early Blight,0.7576823,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160217_aug_77aug90.jpg,Early Blight,0,Early Blight,Early Blight,0.99927217,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160217_aug_78aug81.jpg,Early Blight,0,Early Blight,Early Blight,0.96529007,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160217_aug_79aug86.jpg,Early Blight,0,Early Blight,Early Blight,0.971787,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160217aug15.jpg,Early Blight,0,Early Blight,Early Blight,0.972531,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160523_aug_50aug114.jpg,Early Blight,0,Early Blight,Early Blight,0.99887174,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160523_aug_51aug111.jpg,Early Blight,0,Early Blight,Early Blight,0.9711949,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160523_aug_52aug112.jpg,Early Blight,0,Early Blight,Late Blight,0.52421045,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160523_aug_53aug115.jpg,Early Blight,0,Early Blight,Early Blight,0.99964154,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160523_aug_54aug113.jpg,Early Blight,0,Early Blight,Early Blight,0.9981096,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_160523aug10.jpg,Early Blight,0,Early Blight,Early Blight,0.98714834,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_161202_aug_45aug118.jpg,Early Blight,0,Early Blight,Early Blight,0.95852435,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_161202_aug_46aug116.jpg,Early Blight,0,Early Blight,Early Blight,0.95852435,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_161202_aug_47aug117.jpg,Early Blight,0,Early Blight,Early Blight,0.5566372,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_161202_aug_48aug30.jpg,Early Blight,0,Early Blight,Early Blight,0.8843145,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_161202_aug_49aug119.jpg,Early Blight,0,Early Blight,Early Blight,0.98167855,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/IMG_20251102_161202aug9.jpg,Early Blight,0,Early Blight,Late Blight,0.67539954,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/early_blight_jpg.rf.1091c0a2a9a3da5b9ad688c89298614c_aug_80aug87.jpg,Early Blight,0,Early Blight,Early Blight,0.972272,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/early_blight_jpg.rf.1091c0a2a9a3da5b9ad688c89298614c_aug_81aug84.jpg,Early Blight,0,Early Blight,Early Blight,0.7356222,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/early_blight_jpg.rf.1091c0a2a9a3da5b9ad688c89298614c_aug_82aug89.jpg,Early Blight,0,Early Blight,Early Blight,0.5570754,True
+/content/Dataset/Field_Test/Tomato_Early_Blight/early_blight_jpg.rf.1091c0a2a9a3da5b9ad688c89298614c_aug_83aug85.jpg,Early Blight,0,Early Blight,Late Blight,0.6618547,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/early_blight_jpg.rf.1091c0a2a9a3da5b9ad688c89298614c_aug_84aug88.jpg,Early Blight,0,Early Blight,Late Blight,0.8940578,False
+/content/Dataset/Field_Test/Tomato_Early_Blight/early_blight_jpg.rf.1091c0a2a9a3da5b9ad688c89298614caug16.jpg,Early Blight,0,Early Blight,Late Blight,0.94675106,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls74_change_90_aug_66aug46.jpg,Late Blight,1,Late Blight,Late Blight,0.9085164,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls74_change_90_aug_67aug49.jpg,Late Blight,1,Late Blight,Late Blight,0.97640705,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls74_change_90_aug_68aug41.jpg,Late Blight,1,Late Blight,Late Blight,0.94680244,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls74_change_90aug22.jpg,Late Blight,1,Late Blight,Late Blight,0.93987983,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls78_change_270_aug_24aug95.jpg,Late Blight,1,Late Blight,Late Blight,0.999915,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls78_change_270_aug_25aug80.jpg,Late Blight,1,Late Blight,Late Blight,0.99490815,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls78_change_270_aug_26aug81.jpg,Late Blight,1,Late Blight,Late Blight,0.9998354,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls78_change_270aug8.jpg,Late Blight,1,Late Blight,Late Blight,0.99999,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_270_aug_51aug69.jpg,Late Blight,1,Late Blight,Late Blight,0.9999776,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_270_aug_52aug74.jpg,Late Blight,1,Late Blight,Late Blight,0.999979,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_270_aug_53aug68.jpg,Late Blight,1,Late Blight,Late Blight,0.9999739,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_270aug17.jpg,Late Blight,1,Late Blight,Late Blight,0.9999883,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_90_aug_27aug85.jpg,Late Blight,1,Late Blight,Late Blight,0.99994624,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_90_aug_28aug97.jpg,Late Blight,1,Late Blight,Late Blight,0.9999844,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_90_aug_29aug89.jpg,Late Blight,1,Late Blight,Late Blight,0.9999181,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_change_90aug9.jpg,Late Blight,1,Late Blight,Late Blight,0.9999937,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_mirror_aug_15aug104.jpg,Late Blight,1,Late Blight,Late Blight,0.9999182,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_mirror_aug_16aug113.jpg,Late Blight,1,Late Blight,Late Blight,0.99997866,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_mirror_aug_17aug109.jpg,Late Blight,1,Late Blight,Late Blight,0.9999994,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Gls79_mirroraug5.jpg,Late Blight,1,Late Blight,Late Blight,0.9999939,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_20251102_155822aug32.jpg,Late Blight,1,Late Blight,Late Blight,0.9971897,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_20251102_160928aug33.jpg,Late Blight,1,Late Blight,Late Blight,0.9998894,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_20251102_161202_aug_57aug50.jpg,Late Blight,1,Late Blight,Late Blight,0.8916922,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_20251102_161202_aug_58aug52.jpg,Late Blight,1,Late Blight,Early Blight,0.95852435,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_20251102_161202_aug_59aug39.jpg,Late Blight,1,Late Blight,Late Blight,0.5321509,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_20251102_161202aug19.jpg,Late Blight,1,Late Blight,Late Blight,0.67539954,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_5808_jpg.rf.9de5af872dd2e7a58b115c4826fb18d4_aug_63aug53.jpg,Late Blight,1,Late Blight,Late Blight,0.9999976,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_5808_jpg.rf.9de5af872dd2e7a58b115c4826fb18d4_aug_64aug43.jpg,Late Blight,1,Late Blight,Late Blight,0.99999034,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_5808_jpg.rf.9de5af872dd2e7a58b115c4826fb18d4_aug_65aug38.jpg,Late Blight,1,Late Blight,Late Blight,0.99999523,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/IMG_5808_jpg.rf.9de5af872dd2e7a58b115c4826fb18d4aug21.jpg,Late Blight,1,Late Blight,Late Blight,0.99999964,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (254)_aug_54aug73.jpg,Late Blight,1,Late Blight,Late Blight,0.9999716,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (254)_aug_55aug71.jpg,Late Blight,1,Late Blight,Late Blight,0.9998217,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (254)_aug_56aug78.jpg,Late Blight,1,Late Blight,Late Blight,0.9995598,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (254)aug18.jpg,Late Blight,1,Late Blight,Late Blight,0.99981433,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (276)_aug_60aug45.jpg,Late Blight,1,Late Blight,Late Blight,0.9985014,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (276)_aug_61aug44.jpg,Late Blight,1,Late Blight,Late Blight,0.98956394,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (276)_aug_62aug40.jpg,Late Blight,1,Late Blight,Late Blight,0.99990404,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LB_ (276)aug20.jpg,Late Blight,1,Late Blight,Late Blight,0.99960023,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-foliar-leasion-on-tomato_jpg.rf.331af81e5b2aae24af0dc9b6d9933591_aug_72aug60.jpg,Late Blight,1,Late Blight,Late Blight,0.96368456,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-foliar-leasion-on-tomato_jpg.rf.331af81e5b2aae24af0dc9b6d9933591_aug_73aug51.jpg,Late Blight,1,Late Blight,Late Blight,0.9996126,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-foliar-leasion-on-tomato_jpg.rf.331af81e5b2aae24af0dc9b6d9933591_aug_74aug37.jpg,Late Blight,1,Late Blight,Late Blight,0.9997497,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-foliar-leasion-on-tomato_jpg.rf.331af81e5b2aae24af0dc9b6d9933591aug24.jpg,Late Blight,1,Late Blight,Late Blight,0.99783164,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-on-a-tomato-leaf_jpg.rf.8a0bcac661db5b0d51beab8e2bf6cd6caug29.jpg,Late Blight,1,Late Blight,Late Blight,0.9995678,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-on-a-tomato-leaf_jpg.rf.8defdb736385f3e1da6fba17b2786ac9_aug_84aug36.jpg,Late Blight,1,Late Blight,Late Blight,0.99991155,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-on-a-tomato-leaf_jpg.rf.8defdb736385f3e1da6fba17b2786ac9aug28.jpg,Late Blight,1,Late Blight,Late Blight,0.9997366,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2_jpg.rf.92fa5ba375a2c3ce572ef7e12695be90aug31.jpg,Late Blight,1,Late Blight,Late Blight,0.9318319,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-tomato-leaf-VikramBisht-MBag_jpg.rf.ec494f1ab0c0417fed47095af181f852_aug_6aug117.jpg,Late Blight,1,Late Blight,Late Blight,0.9997837,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-tomato-leaf-VikramBisht-MBag_jpg.rf.ec494f1ab0c0417fed47095af181f852_aug_7aug116.jpg,Late Blight,1,Late Blight,Late Blight,0.9974814,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-tomato-leaf-VikramBisht-MBag_jpg.rf.ec494f1ab0c0417fed47095af181f852_aug_8aug115.jpg,Late Blight,1,Late Blight,Late Blight,0.99977106,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Late-blight-tomato-leaf-VikramBisht-MBag_jpg.rf.ec494f1ab0c0417fed47095af181f852aug2.jpg,Late Blight,1,Late Blight,Late Blight,0.99999034,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_aug_36aug79.jpg,Late Blight,1,Late Blight,Late Blight,0.9578806,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_aug_37aug87.jpg,Late Blight,1,Late Blight,Late Blight,0.9789973,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_aug_38aug67.jpg,Late Blight,1,Late Blight,Late Blight,0.9978794,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_jpg.rf.93780f99f071013cf0764b40fc6db48c_aug_48aug77.jpg,Late Blight,1,Late Blight,Late Blight,0.98926336,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_jpg.rf.93780f99f071013cf0764b40fc6db48c_aug_49aug65.jpg,Late Blight,1,Late Blight,Late Blight,0.99996793,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_jpg.rf.93780f99f071013cf0764b40fc6db48c_aug_50aug75.jpg,Late Blight,1,Late Blight,Late Blight,0.9914329,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q_jpg.rf.93780f99f071013cf0764b40fc6db48caug16.jpg,Late Blight,1,Late Blight,Late Blight,0.99997354,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4qaug12.jpg,Late Blight,1,Late Blight,Late Blight,0.65272814,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb11_mirror_verticalaug34.jpg,Late Blight,1,Late Blight,Late Blight,0.9986493,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb51_mirror_aug_39aug83.jpg,Late Blight,1,Late Blight,Late Blight,0.9079392,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb51_mirror_aug_40aug96.jpg,Late Blight,1,Late Blight,Late Blight,0.99852705,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb51_mirror_aug_41aug91.jpg,Late Blight,1,Late Blight,Late Blight,0.99072427,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb51_mirroraug13.jpg,Late Blight,1,Late Blight,Late Blight,0.87577116,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb52_change_90_aug_42aug64.jpg,Late Blight,1,Late Blight,Late Blight,0.99847466,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb52_change_90_aug_43aug63.jpg,Late Blight,1,Late Blight,Late Blight,0.93258667,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb52_change_90_aug_44aug70.jpg,Late Blight,1,Late Blight,Late Blight,0.9994677,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb52_change_90aug14.jpg,Late Blight,1,Late Blight,Late Blight,0.99996424,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb69_aug_45aug76.jpg,Late Blight,1,Late Blight,Late Blight,0.98274773,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb69_aug_46aug72.jpg,Late Blight,1,Late Blight,Early Blight,0.9210241,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb69_aug_47aug66.jpg,Late Blight,1,Late Blight,Late Blight,0.8688317,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb69aug15.jpg,Late Blight,1,Late Blight,Early Blight,0.57057214,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb8_mirror_vertical_aug_10aug118.jpg,Late Blight,1,Late Blight,Late Blight,0.999376,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb8_mirror_vertical_aug_11aug111.jpg,Late Blight,1,Late Blight,Late Blight,0.99976426,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb8_mirror_vertical_aug_9aug103.jpg,Late Blight,1,Late Blight,Late Blight,0.9878807,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb8_mirror_verticalaug3.jpg,Late Blight,1,Late Blight,Late Blight,0.99911684,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb97_aug_21aug84.jpg,Late Blight,1,Late Blight,Late Blight,0.9996706,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb97_aug_22aug101.jpg,Late Blight,1,Late Blight,Late Blight,0.9979791,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb97_aug_23aug82.jpg,Late Blight,1,Late Blight,Late Blight,0.9964301,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Lb97aug7.jpg,Late Blight,1,Late Blight,Late Blight,0.99857676,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Leaf-2Bsymptoms-2BMDA_jpg.rf.39b220104d04636fad4f5aae043826cb_aug_0aug108.jpg,Late Blight,1,Late Blight,Early Blight,0.87938756,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Leaf-2Bsymptoms-2BMDA_jpg.rf.39b220104d04636fad4f5aae043826cb_aug_1aug106.jpg,Late Blight,1,Late Blight,Late Blight,0.5953334,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Leaf-2Bsymptoms-2BMDA_jpg.rf.39b220104d04636fad4f5aae043826cb_aug_2aug119.jpg,Late Blight,1,Late Blight,Early Blight,0.8513961,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Leaf-2Bsymptoms-2BMDA_jpg.rf.39b220104d04636fad4f5aae043826cbaug0.jpg,Late Blight,1,Late Blight,Early Blight,0.94093513,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Tomato-20bacterial-20canker-JPG_jpg.rf.8b568c1d5efcfdcef44c606eb076b889_aug_30aug92.jpg,Late Blight,1,Late Blight,Late Blight,0.9093117,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Tomato-20bacterial-20canker-JPG_jpg.rf.8b568c1d5efcfdcef44c606eb076b889_aug_31aug98.jpg,Late Blight,1,Late Blight,Late Blight,0.710047,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Tomato-20bacterial-20canker-JPG_jpg.rf.8b568c1d5efcfdcef44c606eb076b889_aug_32aug90.jpg,Late Blight,1,Late Blight,Early Blight,0.5534934,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/Tomato-20bacterial-20canker-JPG_jpg.rf.8b568c1d5efcfdcef44c606eb076b889aug10.jpg,Late Blight,1,Late Blight,Late Blight,0.9004477,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/TomatoBlight-JPG_jpg.rf.234cbc5809dc7d942e46760a63e10d9f_aug_33aug88.jpg,Late Blight,1,Late Blight,Late Blight,0.9961993,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/TomatoBlight-JPG_jpg.rf.234cbc5809dc7d942e46760a63e10d9f_aug_34aug86.jpg,Late Blight,1,Late Blight,Late Blight,0.99910504,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/TomatoBlight-JPG_jpg.rf.234cbc5809dc7d942e46760a63e10d9f_aug_35aug93.jpg,Late Blight,1,Late Blight,Late Blight,0.99964285,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/TomatoBlight-JPG_jpg.rf.234cbc5809dc7d942e46760a63e10d9faug11.jpg,Late Blight,1,Late Blight,Late Blight,0.99995005,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/dsc_8140cs_aug_3aug114.jpg,Late Blight,1,Late Blight,Late Blight,0.6021513,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/dsc_8140cs_aug_4aug99.jpg,Late Blight,1,Late Blight,Late Blight,0.97716194,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/dsc_8140cs_aug_5aug102.jpg,Late Blight,1,Late Blight,Late Blight,0.8173437,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/dsc_8140csaug1.jpg,Late Blight,1,Late Blight,Late Blight,0.9999763,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/late_jpg.rf.f64883c6ac50eb4f477851ddc23305e8_aug_69aug47.jpg,Late Blight,1,Late Blight,Late Blight,0.99993646,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/late_jpg.rf.f64883c6ac50eb4f477851ddc23305e8_aug_70aug48.jpg,Late Blight,1,Late Blight,Late Blight,0.93878645,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/late_jpg.rf.f64883c6ac50eb4f477851ddc23305e8_aug_71aug42.jpg,Late Blight,1,Late Blight,Late Blight,0.99970406,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/late_jpg.rf.f64883c6ac50eb4f477851ddc23305e8aug23.jpg,Late Blight,1,Late Blight,Late Blight,0.99687624,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/lateblightTom_lesionaug30.jpg,Late Blight,1,Late Blight,Late Blight,0.99977344,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/lb_leaf_lesions2x1200_jpg.rf.3a72cc9627c3ba6d79a876e19220824e_aug_81aug56.jpg,Late Blight,1,Late Blight,Late Blight,0.9984451,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/lb_leaf_lesions2x1200_jpg.rf.3a72cc9627c3ba6d79a876e19220824e_aug_82aug62.jpg,Late Blight,1,Late Blight,Late Blight,0.9858285,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/lb_leaf_lesions2x1200_jpg.rf.3a72cc9627c3ba6d79a876e19220824e_aug_83aug57.jpg,Late Blight,1,Late Blight,Late Blight,0.98787713,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/lb_leaf_lesions2x1200_jpg.rf.3a72cc9627c3ba6d79a876e19220824eaug27.jpg,Late Blight,1,Late Blight,Late Blight,0.9801594,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/p1020076cs_aug_78aug35.jpg,Late Blight,1,Late Blight,Late Blight,0.9769498,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/p1020076cs_aug_79aug59.jpg,Late Blight,1,Late Blight,Late Blight,0.9616302,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/p1020076cs_aug_80aug55.jpg,Late Blight,1,Late Blight,Late Blight,0.9614946,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/p1020076csaug26.jpg,Late Blight,1,Late Blight,Late Blight,0.9711358,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/symptoms_of_late_blight_0_jpg.rf.417903f6c86ccb4f4bcd7139e0867018_aug_75aug58.jpg,Late Blight,1,Late Blight,Late Blight,0.9403546,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/symptoms_of_late_blight_0_jpg.rf.417903f6c86ccb4f4bcd7139e0867018_aug_76aug54.jpg,Late Blight,1,Late Blight,Late Blight,0.99969923,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/symptoms_of_late_blight_0_jpg.rf.417903f6c86ccb4f4bcd7139e0867018_aug_77aug61.jpg,Late Blight,1,Late Blight,Late Blight,0.99522877,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/symptoms_of_late_blight_0_jpg.rf.417903f6c86ccb4f4bcd7139e0867018aug25.jpg,Late Blight,1,Late Blight,Late Blight,0.9952892,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato-late-blight-leaf-61-3x32_aug_12aug112.jpg,Late Blight,1,Late Blight,Late Blight,0.99629766,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato-late-blight-leaf-61-3x32_aug_13aug110.jpg,Late Blight,1,Late Blight,Late Blight,0.9840986,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato-late-blight-leaf-61-3x32_aug_14aug105.jpg,Late Blight,1,Late Blight,Late Blight,0.9985385,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato-late-blight-leaf-61-3x32aug4.jpg,Late Blight,1,Late Blight,Late Blight,0.99888045,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato.early.blightH_aug_18aug100.jpg,Late Blight,1,Late Blight,Early Blight,0.6903047,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato.early.blightH_aug_19aug107.jpg,Late Blight,1,Late Blight,Early Blight,0.61219174,False
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato.early.blightH_aug_20aug94.jpg,Late Blight,1,Late Blight,Late Blight,0.8887251,True
+/content/Dataset/Field_Test/Tomato_leaf_late_blight/tomato.early.blightHaug6.jpg,Late Blight,1,Late Blight,Late Blight,0.87159866,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/1723454507354_aug_44aug83.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.771969,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/1723454507354_aug_45aug80.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.81929916,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/1723454507354aug22.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.7104703,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/1723454507465_aug_58aug67.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.98979187,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/1723454507465_aug_59aug66.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.56818897,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/1723454507465aug29.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9208158,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/5454635393351680.jpeg_aug_14aug115.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.6293547,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/5454635393351680.jpeg_aug_15aug46.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.51139027,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/5454635393351680.jpegaug7.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.97410244,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/6134794031202304-600x272-jpeg_jpg.rf.5482c323fe160b26426628094ae3646baug42.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.90582204,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/66e7583ebe11cf0bd06435e4167bd4fdaug41.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9996699,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/8_20mistakes_204_aug_72aug61.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99856704,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/8_20mistakes_204_aug_73aug62.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9985507,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/8_20mistakes_204aug36.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99964106,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls11_mirror_vertical_aug_42aug85.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.5659502,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls11_mirror_vertical_aug_43aug86.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.79548,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls11_mirror_verticalaug21.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.7150791,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls12_mirror_aug_46aug81.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.98578286,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls12_mirror_aug_47aug92.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9623561,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls12_mirroraug23.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.8548658,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls1_mirror_aug_38aug82.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9999782,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls1_mirror_aug_39aug84.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9999845,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls1_mirroraug19.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9997998,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls21_change_270aug43.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99849105,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls21_hight_aug_56aug78.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99994683,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls21_hight_aug_57aug79.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.999992,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls21_hightaug28.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9999951,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls29_change_180_aug_40aug89.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.72268057,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls29_change_180_aug_41aug91.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.6134953,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls29_change_180aug20.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.9722233,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls36_hight_aug_20aug116.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.9269092,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls36_hight_aug_21aug118.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.9330989,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls36_hightaug10.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.9273878,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls41_change_270_aug_50aug90.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99958163,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls41_change_270_aug_51aug77.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.93684286,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls41_change_270aug25.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9997085,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls43_change_90_aug_60aug75.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,1.0,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls43_change_90_aug_61aug73.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99999905,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls43_change_90aug30.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.99999976,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls46_change_90_aug_6aug53.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9743809,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls46_change_90_aug_7aug56.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9734562,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls46_change_90aug3.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9837397,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls47aug44.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.98748034,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls76_aug_34aug97.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.7196495,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls76_aug_35aug103.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9898151,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls76_change_180_aug_30aug96.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.99825126,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls76_change_180_aug_31aug100.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9986576,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls76_change_180aug15.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.99855536,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls76aug17.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.78155535,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls7_change_270_aug_64aug68.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9291064,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls7_change_270_aug_65aug71.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.58982944,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls7_change_270aug32.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.59716654,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls7_lower_aug_0aug57.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9845664,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls7_lower_aug_1aug52.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9763155,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls7_loweraug0.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.7898117,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls81_lower_aug_2aug51.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.76222473,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls81_lower_aug_3aug54.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.61670625,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Gls81_loweraug1.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.7705438,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/IMG-20240812-WA0213_aug_70aug59.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.7569083,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/IMG-20240812-WA0213_aug_71aug60.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.82901573,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/IMG-20240812-WA0213aug35.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.8613594,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg_aug_52aug74.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9998323,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg_aug_53aug76.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9994388,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Original_e-blight.JPG.rend.hgtvcom.966.725.jpegaug26.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.99994266,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/SS_ (990)_aug_24aug107.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.90264326,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/SS_ (990)_aug_25aug113.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.851207,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/SS_ (990)aug12.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.8117572,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Septoria_tomato_Margaret-20B_p8170755_0002_25004_jpg.rf.3fbb14d553c623c77f342b3a54baddab_aug_66aug70.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.50853777,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Septoria_tomato_Margaret-20B_p8170755_0002_25004_jpg.rf.3fbb14d553c623c77f342b3a54baddab_aug_67aug63.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.83289224,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Septoria_tomato_Margaret-20B_p8170755_0002_25004_jpg.rf.3fbb14d553c623c77f342b3a54baddabaug33.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.719592,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Tomato-Plant-with-Septoria-Leaf-Spot_aug_68aug65.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.5892637,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Tomato-Plant-with-Septoria-Leaf-Spot_aug_69aug64.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.73948985,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/Tomato-Plant-with-Septoria-Leaf-Spotaug34.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9037945,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/b54d0e40027ff5e90e8ba7e1e9abf9bdaug39.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.63029575,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/classic-septoria_aug_10aug48.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9014606,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/classic-septoria_aug_11aug49.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9608171,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/classic-septoriaaug5.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9944753,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG_aug_62aug69.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9995042,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG_aug_63aug72.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.6767585,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/early+blight+on+leaf+yel+halo+IMG_2313.JPGaug31.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.74104935,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/early-blight-of-tomato-tomato-1aug38.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9880607,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/eblight5_aug_18aug110.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9490372,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/eblight5_aug_19aug117.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9885925,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/eblight5aug9.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9999865,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/images (1)_aug_54aug93.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.81946915,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/images (1)_aug_55aug87.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.68302536,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/images (1)aug27.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.6719505,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-blight-treatment-blight_jpg.rf.78cbf6055199828cb682fd0a6435a157_aug_74aug58.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.99243873,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-blight-treatment-blight_jpg.rf.78cbf6055199828cb682fd0a6435a157aug37.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.8888576,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-early-blight-e1437503226856_aug_4aug50.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.55993086,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-early-blight-e1437503226856_aug_5aug55.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.55348563,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-early-blight-e1437503226856aug2.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.89984643,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-early-blightH_jpg.rf.2633fbae0a933eb2711cb8466f34aca1_aug_12aug119.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.8574976,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-early-blightH_jpg.rf.2633fbae0a933eb2711cb8466f34aca1_aug_13aug114.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.66789573,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-early-blightH_jpg.rf.2633fbae0a933eb2711cb8466f34aca1aug6.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.5184463,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-3-500x384_aug_32aug104.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.97928476,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-3-500x384_aug_33aug106.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.44592854,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-3-500x384_jpg.rf.40a23512bd3b6d8df2115d7f591913fb_aug_16aug112.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9059953,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-3-500x384_jpg.rf.40a23512bd3b6d8df2115d7f591913fb_aug_17aug111.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.8059112,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-3-500x384_jpg.rf.40a23512bd3b6d8df2115d7f591913fbaug8.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.65597856,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-3-500x384aug16.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.6286784,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-5_jpg.rf.fab97ae4bb3726e33dcbde7262ec6a65aug40.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9997328,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_aug_22aug109.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.8435088,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_aug_23aug108.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9779569,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_jpg.rf.06783859d6d3e49976374e4146674e0b_aug_48aug94.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.93287843,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_jpg.rf.06783859d6d3e49976374e4146674e0b_aug_49aug88.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.75008607,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_jpg.rf.06783859d6d3e49976374e4146674e0baug24.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.55087155,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_jpg.rf.5e63d9a20f5557b9bb3617e79b48ef85_aug_26aug95.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.89255106,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_jpg.rf.5e63d9a20f5557b9bb3617e79b48ef85_aug_27aug101.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9557575,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--_jpg.rf.5e63d9a20f5557b9bb3617e79b48ef85aug13.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.8748857,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot--aug11.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.72750866,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot-_aug_28aug105.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.537903,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot-_aug_29aug102.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.46480808,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato-septoria-leaf-spot-aug14.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Septoria Leaf Spot,0.94298255,True
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato_D2b-Early-blight---RPitblado_zoom_jpg.rf.93df1c3cb830b3940e4a23a5c4a05598_aug_8aug45.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.97667444,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato_D2b-Early-blight---RPitblado_zoom_jpg.rf.93df1c3cb830b3940e4a23a5c4a05598_aug_9aug47.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.9350266,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomato_D2b-Early-blight---RPitblado_zoom_jpg.rf.93df1c3cb830b3940e4a23a5c4a05598aug4.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Late Blight,0.97906464,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomatoseptorialeafspotjpg-788d20798a3c74e7_aug_36aug98.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9998196,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomatoseptorialeafspotjpg-788d20798a3c74e7_aug_37aug99.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9980519,False
+/content/Dataset/Field_Test/Tomato_septora_leaf_spot/tomatoseptorialeafspotjpg-788d20798a3c74e7aug18.jpg,Septoria Leaf Spot,2,Septoria Leaf Spot,Early Blight,0.9998123,False
