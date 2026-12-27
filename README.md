@@ -4,7 +4,55 @@ This project classifies tomato leaf photos into three diseases: **Early Blight**
 
 **Main result:** the first model scored 94.5% on PlantVillage validation photos but only 51.4% on field photos. After adding 145 field-style training photos, stronger image changes and a newer network, field accuracy rose to **68.7%** on the same photos. It is still a learning prototype and not reliable enough for farm use.
 
-**[Open the live demo in Google Colab](https://colab.research.google.com/github/Viraj0027/Tomato-Leaf-Disease-Detection/blob/main/notebooks/Live_Demo.ipynb)** · One-page report: [PDF](docs/Tomato_Leaf_Disease_Report.pdf) / [Word](docs/Tomato_Leaf_Disease_Report.docx)
+One-page report: [PDF](docs/Tomato_Leaf_Disease_Report.pdf) / [Word](docs/Tomato_Leaf_Disease_Report.docx)
+
+## How to run
+
+### Option 1: Google Colab (easiest)
+
+You only need a Google account. There is nothing to install and no dataset to download.
+
+1. **[Click here to open the notebook in Colab](https://colab.research.google.com/github/Viraj0027/Tomato-Leaf-Disease-Detection/blob/main/notebooks/Live_Demo.ipynb)**.
+2. In the menu, choose **Runtime → Run all**. If Colab shows a warning that the notebook is from GitHub, choose **Run anyway**.
+3. Wait until five sample photos appear with their answers.
+4. Go to **step 5** of the notebook, click **Choose Files** and pick one or more tomato leaf photos (JPG or PNG).
+5. The answer and the score for each disease appear below each photo. To try more photos, run the step 5 cell again.
+
+### Option 2: Your own computer
+
+You need [Git](https://git-scm.com/downloads) and Python 3.11. These commands are for Windows.
+
+```
+git clone https://github.com/Viraj0027/Tomato-Leaf-Disease-Detection.git
+cd Tomato-Leaf-Disease-Detection
+py -3.11 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python src/predict.py examples/2_septoria.jpg
+```
+
+The last line should print `Septoria Leaf Spot` with a score of about 86%. To test your own photo, replace `examples/2_septoria.jpg` with its path.
+
+On Mac or Linux, use `python3.11 -m venv .venv` and `.venv/bin/python` instead.
+
+### What the answer means
+
+- The answer is the disease with the highest score.
+- **"Not sure"** means the highest score is below 70%.
+- The model knows only these three diseases, so please use photos of one of them. It cannot recognise a healthy leaf.
+- Some answers will be wrong: it gets about 69 of 100 field photos right.
+
+### Files
+
+| File | What it does |
+|---|---|
+| `notebooks/Live_Demo.ipynb` | Runs the improved model on new photos |
+| `notebooks/Tomato_Leaf_Disease_Classification.ipynb` | Original Colab training run of the first model |
+| `src/train_improved.py` | Trains the improved model |
+| `src/make_field_train.py` | Leaves out training photos that also appear in the test set |
+| `src/evaluate.py` | Tests a model on the field photos |
+| `src/predict.py` | Predicts the disease in a photo |
+| `models/final_model.keras` | The improved model |
+| `app.py` | Optional web page version of the demo |
 
 ## Results
 
@@ -31,6 +79,10 @@ Some photos the improved model got wrong:
 
 ![Wrong predictions of the improved model on field photos](results/improved/raw_field_test_clean/mistakes.png)
 
+### How well "Not sure" works
+
+The demo says "Not sure" when the top score is below 70%. That limit was picked by hand. On the main field test it caught 70 of 112 wrong answers, but it also hid 86 of 246 correct ones. Of the 202 photos it still answered, 79.2% were right.
+
 ### How the improved model was chosen
 
 Versions were compared on the 145 PlantDoc training photos, each time scoring photos that version had not trained on. The field test photos were not used for this choice, and the chosen model was tested on them once.
@@ -55,34 +107,11 @@ The improvement is larger on test photos that also appear in PlantDoc (49.7% to 
 - The raw folder still has repeated files, and some photos are filed under two diseases or have a file name that mentions another disease or crop. The cleaned test removes 69 files: 46 with contradictory labels and 23 extra copies.
 - The cleaning rules use only file contents and file names, not model predictions. They are in `clean_field_images()` in `src/preprocess.py`. No plant expert checked the labels, so some errors probably remain.
 
-## Quick start in Google Colab
+## Repeat the tests and training (optional)
 
-No installation or GPU is needed.
+The demo does not need any of this. First do the setup in [Option 2](#option-2-your-own-computer). Training is much faster on a GPU.
 
-1. Open [`notebooks/Live_Demo.ipynb` in Colab](https://colab.research.google.com/github/Viraj0027/Tomato-Leaf-Disease-Detection/blob/main/notebooks/Live_Demo.ipynb).
-2. Choose **Runtime → Run all**. The code and model are downloaded from this repository.
-3. At step 5 of the notebook, click **Choose Files** and pick tomato leaf photos (JPG or PNG).
-
-| Notebook | What it is for |
-|---|---|
-| `notebooks/Live_Demo.ipynb` | Runs the improved model on new photos |
-| `notebooks/Tomato_Leaf_Disease_Classification.ipynb` | Original Colab training run of the first model |
-
-## Steps to run on your own computer
-
-These steps were tested on Windows with Python 3.11. Training is much faster on a GPU.
-
-**1. Install**
-
-```
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-On Mac or Linux, use `source .venv/bin/activate` for the second line.
-
-**2. Get the photos** (not needed for the demo or for predicting your own photos)
+**1. Get the photos**
 
 - **PlantVillage:** from [spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset), copy the three tomato folders below from `raw/color`.
 - **Field test photos:** download [Tomato Leaf Disease Classification Dataset in Pakistan](https://data.mendeley.com/datasets/3mbnb82mxd). Copy the contents of `Dataset (raw)` into `Field_Raw`. To repeat the original test, copy the contents of `Augmented Dataset/test` into `Field_Test`.
@@ -101,39 +130,23 @@ Dataset/
 
 Folders for other classes, such as healthy leaves, are ignored.
 
-**3. Test the saved models on field photos**
+**2. Test the saved models on field photos**
 
 ```
-python src/evaluate.py --field-dir Dataset/Field_Raw --clean --out outputs/raw_clean
-python src/evaluate.py --field-dir Dataset/Field_Raw --clean --model models/baseline_model.keras --out outputs/baseline
+.venv\Scripts\python src/evaluate.py --field-dir Dataset/Field_Raw --clean --out outputs/raw_clean
+.venv\Scripts\python src/evaluate.py --field-dir Dataset/Field_Raw --clean --model models/baseline_model.keras --out outputs/baseline
 ```
 
-**4. Predict your own photo**
+**3. Train again**
 
 ```
-python src/predict.py my_leaf.jpg
-```
-
-**5. Open the web demo (optional)**
-
-```
-python app.py
-```
-
-Then open the address it prints. Upload a photo or click one of the samples, which are labelled with the disease given in the dataset.
-
-The demo says "Not sure" when the top score is below 70%. That limit was picked by hand. On the main field test it caught 70 of 112 wrong answers, but it also hid 86 of 246 correct ones. Of the 202 photos it still answered, 79.2% were right.
-
-**6. Train again (optional)**
-
-```
-python src/make_field_train.py
-python src/train_improved.py
+.venv\Scripts\python src/make_field_train.py
+.venv\Scripts\python src/train_improved.py
 ```
 
 The first command picks the PlantDoc photos that are not in the test data. The new model is saved in `outputs/` and does not replace the saved one. Scores will vary a little between runs.
 
-`python src/train.py` trains the first model. Its original Colab run, with outputs, is in `notebooks/`.
+`.venv\Scripts\python src/train.py` trains the first model. Its original Colab run, with outputs, is in `notebooks/`.
 
 ## How it works
 
