@@ -2,6 +2,8 @@
 
 This project looks at a photo of a tomato leaf and says which disease it has: Early Blight, Late Blight or Septoria Leaf Spot.
 
+The model was trained mostly on clean lab photos and then tested on real-field photos from a different source, to see how well it holds up outside the lab.
+
 ## How to run it
 
 The easiest way is Google Colab. You don't have to install anything.
@@ -22,6 +24,17 @@ py -3.11 -m venv .venv
 .venv\Scripts\python src/predict.py examples/2_septoria.jpg
 ```
 
+The last command should say Septoria Leaf Spot, about 86%. To try your own photo, change the file name at the end.
+
+## How it works
+
+1. The photo is resized to 224 × 224.
+2. EfficientNetB0, a ready-made network, picks out the patterns in the leaf.
+3. A small classifier on top turns those patterns into a score for each disease.
+4. The highest score is the answer.
+
+Training was done in two steps. First only the new classifier was trained, then the later half of EfficientNetB0 was trained too, at a much slower rate. The training photos were also randomly cropped, turned, blurred and changed in brightness and colour, so they look more like photos taken on a phone.
+
 ## Results
 
 The test photos are real-field photos from a different dataset, and none of them were used for training.
@@ -35,7 +48,9 @@ The test photos are real-field photos from a different dataset, and none of them
 
 The first model got 94.5% on clean lab photos but only about half of the field photos right. Lab photos show one leaf on a plain background. Field photos have soil, hands, shadows and other leaves.
 
-Adding 145 field-style photos to the training helped the most.
+Adding 145 field-style photos to the training helped the most. Many photos in that dataset (PlantDoc) were also in the test set, so 201 of its 348 photos were left out. Otherwise the score would have looked better than it really is.
+
+![Lab photos on top, field photos below](results/lab_vs_field_samples.png)
 
 ## What still goes wrong
 
@@ -46,6 +61,12 @@ Adding 145 field-style photos to the training helped the most.
 Some photos it got wrong:
 
 ![Photos the model got wrong](results/improved/raw_field_test_clean/mistakes.png)
+
+## What could be done next
+
+- Collect more field photos, especially of Early Blight
+- Ask a plant expert to check the labels
+- Add healthy leaves and more diseases
 
 ## What was used
 
