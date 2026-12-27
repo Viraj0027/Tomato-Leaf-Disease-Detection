@@ -52,6 +52,10 @@ Adding 145 field-style photos to the training helped the most. Many photos in th
 
 ![Lab photos on top, field photos below](results/lab_vs_field_samples.png)
 
+This chart shows what the improved model answered for each disease. The diagonal boxes are the correct answers.
+
+<img src="results/improved/raw_field_test_clean/confusion_matrix.png" alt="Confusion matrix of the improved model on field photos" width="520">
+
 ## What still goes wrong
 
 - Early Blight is often confused with Late Blight.
