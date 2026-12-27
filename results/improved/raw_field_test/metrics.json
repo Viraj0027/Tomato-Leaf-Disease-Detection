@@ -1,0 +1,28 @@
+{
+  "images_found": 427,
+  "images_tested": 427,
+  "cleaned": false,
+  "correct": 282,
+  "accuracy": 0.6604215456674473,
+  "macro_f1": 0.6493562118241194,
+  "per_class": {
+    "Early Blight": {
+      "precision": 0.46875,
+      "recall": 0.5042016806722689,
+      "f1-score": 0.48582995951417,
+      "support": 119.0
+    },
+    "Late Blight": {
+      "precision": 0.5977011494252874,
+      "recall": 0.9203539823008849,
+      "f1-score": 0.7247386759581882,
+      "support": 113.0
+    },
+    "Septoria Leaf Spot": {
+      "precision": 0.944,
+      "recall": 0.6051282051282051,
+      "f1-score": 0.7375,
+      "support": 195.0
+    }
+  }
+}

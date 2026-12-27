@@ -1,0 +1,359 @@
+image,actual,predicted,confidence,correct
+Tomato_Early_blight_leaf/100_46341.jpg,Early Blight,Late Blight,0.59723616,False
+Tomato_Early_blight_leaf/126689-004-D622CD2F.jpg,Early Blight,Late Blight,0.73011714,False
+Tomato_Early_blight_leaf/1576389-early%20blight%20symptoms.jpg,Early Blight,Early Blight,0.5043867,True
+Tomato_Early_blight_leaf/1723454500663.jpg,Early Blight,Early Blight,0.86902493,True
+Tomato_Early_blight_leaf/1723454501459.jpg,Early Blight,Early Blight,0.6265224,True
+Tomato_Early_blight_leaf/1723454503004.jpg,Early Blight,Early Blight,0.5654086,True
+Tomato_Early_blight_leaf/1723454503045.jpg,Early Blight,Septoria Leaf Spot,0.53348595,False
+Tomato_Early_blight_leaf/1723454503368.jpg,Early Blight,Early Blight,0.39227504,True
+Tomato_Early_blight_leaf/1723454503528.jpg,Early Blight,Early Blight,0.8241917,True
+Tomato_Early_blight_leaf/1723454503933.jpg,Early Blight,Early Blight,0.45613703,True
+Tomato_Early_blight_leaf/1723454504369.jpg,Early Blight,Early Blight,0.41130385,True
+Tomato_Early_blight_leaf/1723454506040.jpg,Early Blight,Early Blight,0.8048065,True
+Tomato_Early_blight_leaf/1723454507087.jpg,Early Blight,Late Blight,0.44135812,False
+Tomato_Early_blight_leaf/1723454507240.jpg,Early Blight,Early Blight,0.4669254,True
+Tomato_Early_blight_leaf/1723454507692.jpg,Early Blight,Late Blight,0.6533612,False
+Tomato_Early_blight_leaf/1723454507847.jpg,Early Blight,Late Blight,0.49061185,False
+Tomato_Early_blight_leaf/20080526-_DSC4211.jpg,Early Blight,Early Blight,0.69413024,True
+Tomato_Early_blight_leaf/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg,Early Blight,Late Blight,0.6507865,False
+Tomato_Early_blight_leaf/Diseased-Tomato-Plant.jpg,Early Blight,Late Blight,0.758078,False
+Tomato_Early_blight_leaf/EBTomato.jpg,Early Blight,Early Blight,0.6777076,True
+Tomato_Early_blight_leaf/EB_(972).jpg,Early Blight,Late Blight,0.7792466,False
+Tomato_Early_blight_leaf/EB_(973).jpg,Early Blight,Late Blight,0.80960304,False
+Tomato_Early_blight_leaf/EB_(981).jpg,Early Blight,Late Blight,0.9416576,False
+Tomato_Early_blight_leaf/EB_(992).jpg,Early Blight,Early Blight,0.84009933,True
+Tomato_Early_blight_leaf/Early-Blight.jpg,Early Blight,Early Blight,0.6754162,True
+Tomato_Early_blight_leaf/Early-blight-660x440.jpg,Early Blight,Early Blight,0.80987966,True
+Tomato_Early_blight_leaf/Early-blight-of-tomato-980x380.jpg,Early Blight,Early Blight,0.9597001,True
+Tomato_Early_blight_leaf/Early_Blight_of_Tomato1687.jpg,Early Blight,Late Blight,0.67571664,False
+Tomato_Early_blight_leaf/Early_blight_1.jpg_1376579808.jpg,Early Blight,Early Blight,0.8475664,True
+Tomato_Early_blight_leaf/Early_blight_on_tomato_leaves_(7871930010).jpg,Early Blight,Early Blight,0.5992499,True
+Tomato_Early_blight_leaf/Gls42.jpg,Early Blight,Early Blight,0.9509135,True
+Tomato_Early_blight_leaf/Gls4_change_90.jpg,Early Blight,Early Blight,0.53009003,True
+Tomato_Early_blight_leaf/Gls64_mirror_vertical.jpg,Early Blight,Early Blight,0.44349918,True
+Tomato_Early_blight_leaf/Gls65_change_270.jpg,Early Blight,Early Blight,0.4500165,True
+Tomato_Early_blight_leaf/IMG-20240729-WA0076.jpg,Early Blight,Early Blight,0.64654875,True
+Tomato_Early_blight_leaf/IMG-20240812-WA0139.jpg,Early Blight,Early Blight,0.8345462,True
+Tomato_Early_blight_leaf/IMG-20240812-WA0145.jpg,Early Blight,Late Blight,0.36569354,False
+Tomato_Early_blight_leaf/IMG-20240812-WA0153.jpg,Early Blight,Early Blight,0.65114915,True
+Tomato_Early_blight_leaf/IMG-20240812-WA0163.jpg,Early Blight,Late Blight,0.48287252,False
+Tomato_Early_blight_leaf/IMG-20240812-WA0261.jpg,Early Blight,Early Blight,0.6122473,True
+Tomato_Early_blight_leaf/IMG-20240812-WA0359.jpg,Early Blight,Late Blight,0.79128027,False
+Tomato_Early_blight_leaf/IMG-20240812-WA0407.jpg,Early Blight,Late Blight,0.4879618,False
+Tomato_Early_blight_leaf/IMG-20240812-WA0429.jpg,Early Blight,Early Blight,0.5019228,True
+Tomato_Early_blight_leaf/IMG-20240812-WA0435.jpg,Early Blight,Septoria Leaf Spot,0.8056749,False
+Tomato_Early_blight_leaf/IMG-20240812-WA0445.jpg,Early Blight,Early Blight,0.50045013,True
+Tomato_Early_blight_leaf/IMG-20240812-WA0453.jpg,Early Blight,Early Blight,0.42782527,True
+Tomato_Early_blight_leaf/IMG20240812111212.jpg,Early Blight,Late Blight,0.86900085,False
+Tomato_Early_blight_leaf/IMG20240812111749.jpg,Early Blight,Septoria Leaf Spot,0.7555631,False
+Tomato_Early_blight_leaf/IMG20240812112050.jpg,Early Blight,Early Blight,0.73238873,True
+Tomato_Early_blight_leaf/IMG_20251102_153119.jpg,Early Blight,Early Blight,0.7387199,True
+Tomato_Early_blight_leaf/IMG_20251102_153239.jpg,Early Blight,Late Blight,0.48327827,False
+Tomato_Early_blight_leaf/IMG_20251102_153246.jpg,Early Blight,Late Blight,0.59607226,False
+Tomato_Early_blight_leaf/IMG_20251102_153620.jpg,Early Blight,Late Blight,0.7019186,False
+Tomato_Early_blight_leaf/IMG_20251102_154008.jpg,Early Blight,Late Blight,0.50162065,False
+Tomato_Early_blight_leaf/IMG_20251102_154702.jpg,Early Blight,Late Blight,0.7102071,False
+Tomato_Early_blight_leaf/IMG_20251102_154710.jpg,Early Blight,Late Blight,0.5316395,False
+Tomato_Early_blight_leaf/IMG_20251102_155059.jpg,Early Blight,Late Blight,0.49578494,False
+Tomato_Early_blight_leaf/IMG_20251102_155133.jpg,Early Blight,Early Blight,0.5439578,True
+Tomato_Early_blight_leaf/IMG_20251102_155138.jpg,Early Blight,Early Blight,0.481688,True
+Tomato_Early_blight_leaf/IMG_20251102_155144.jpg,Early Blight,Septoria Leaf Spot,0.40959668,False
+Tomato_Early_blight_leaf/IMG_20251102_155205.jpg,Early Blight,Late Blight,0.8967187,False
+Tomato_Early_blight_leaf/IMG_20251102_155246.jpg,Early Blight,Late Blight,0.78929955,False
+Tomato_Early_blight_leaf/IMG_20251102_155250.jpg,Early Blight,Late Blight,0.614319,False
+Tomato_Early_blight_leaf/IMG_20251102_155305.jpg,Early Blight,Late Blight,0.55523765,False
+Tomato_Early_blight_leaf/IMG_20251102_155435.jpg,Early Blight,Early Blight,0.6163713,True
+Tomato_Early_blight_leaf/IMG_20251102_155511.jpg,Early Blight,Late Blight,0.61418986,False
+Tomato_Early_blight_leaf/IMG_20251102_155609.jpg,Early Blight,Late Blight,0.59628063,False
+Tomato_Early_blight_leaf/IMG_20251102_155634.jpg,Early Blight,Early Blight,0.51084423,True
+Tomato_Early_blight_leaf/IMG_20251102_155726.jpg,Early Blight,Early Blight,0.71929604,True
+Tomato_Early_blight_leaf/IMG_20251102_155827.jpg,Early Blight,Early Blight,0.5105782,True
+Tomato_Early_blight_leaf/IMG_20251102_160035.jpg,Early Blight,Early Blight,0.54869336,True
+Tomato_Early_blight_leaf/IMG_20251102_160221.jpg,Early Blight,Late Blight,0.770869,False
+Tomato_Early_blight_leaf/IMG_20251102_160234.jpg,Early Blight,Early Blight,0.7889012,True
+Tomato_Early_blight_leaf/IMG_20251102_160523.jpg,Early Blight,Early Blight,0.65741545,True
+Tomato_Early_blight_leaf/IMG_20251102_160922.jpg,Early Blight,Late Blight,0.92139524,False
+Tomato_Early_blight_leaf/IMG_20251102_160925.jpg,Early Blight,Late Blight,0.7222737,False
+Tomato_Early_blight_leaf/IMG_20251102_160940.jpg,Early Blight,Early Blight,0.52807444,True
+Tomato_Early_blight_leaf/IMG_20251102_161007.jpg,Early Blight,Late Blight,0.66438454,False
+Tomato_Early_blight_leaf/IMG_20251102_161020.jpg,Early Blight,Late Blight,0.45384914,False
+Tomato_Early_blight_leaf/IMG_20251102_161104.jpg,Early Blight,Early Blight,0.78356576,True
+Tomato_Early_blight_leaf/IMG_20251102_161134.jpg,Early Blight,Early Blight,0.6088099,True
+Tomato_Early_blight_leaf/IMG_20251102_161144.jpg,Early Blight,Late Blight,0.7616267,False
+Tomato_Early_blight_leaf/IMG_20251102_161230.jpg,Early Blight,Late Blight,0.5964828,False
+Tomato_Early_blight_leaf/IMG_20251102_161239.jpg,Early Blight,Late Blight,0.6433056,False
+Tomato_Early_blight_leaf/IMG_20251102_161544.jpg,Early Blight,Late Blight,0.729163,False
+Tomato_Early_blight_leaf/IMG_2254.JPG.jpg,Early Blight,Early Blight,0.8976417,True
+Tomato_Early_blight_leaf/Tomato%20early%20blight%20target%20like%20leaf%20spot.jpg,Early Blight,Early Blight,0.82507575,True
+Tomato_Early_blight_leaf/Tomato-Early-Blight.jpg,Early Blight,Late Blight,0.76105434,False
+Tomato_Early_blight_leaf/Tomato-diseases-prevention-treatment--Early-blight-_jpg.rf.83f31e79700bb2de422ce9eafe28d2d0.jpg,Early Blight,Late Blight,0.6290554,False
+Tomato_Early_blight_leaf/_storage_emulated_0_DCIM_Camera_IMG_20251102_155855.jpg,Early Blight,Late Blight,0.7951254,False
+Tomato_Early_blight_leaf/_storage_emulated_0_DCIM_Camera_IMG_20251102_161045.jpg,Early Blight,Early Blight,0.7049068,True
+Tomato_Early_blight_leaf/_storage_emulated_0_DCIM_Camera_IMG_20251102_161217.jpg,Early Blight,Early Blight,0.519307,True
+Tomato_Early_blight_leaf/bugs-and-blight-061.jpg,Early Blight,Early Blight,0.5299265,True
+Tomato_Early_blight_leaf/dscn3168.jpg,Early Blight,Early Blight,0.6828647,True
+Tomato_Early_blight_leaf/early-blight-2x.jpg,Early Blight,Late Blight,0.605726,False
+Tomato_Early_blight_leaf/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg,Early Blight,Late Blight,0.66923964,False
+Tomato_Early_blight_leaf/early-blight-tomato-causal-agents-260nw-1746486380.jpg,Early Blight,Late Blight,0.8880673,False
+Tomato_Early_blight_leaf/early-blight1.jpg,Early Blight,Late Blight,0.8760342,False
+Tomato_Early_blight_leaf/early_blight1-150x150.jpg,Early Blight,Early Blight,0.9344601,True
+Tomato_Early_blight_leaf/early_blight_jpg.rf.2681831d98718a2ec71dd0e59e2cdab3.jpg,Early Blight,Early Blight,0.95383656,True
+Tomato_Early_blight_leaf/earlyblight21_.jpg,Early Blight,Late Blight,0.64569294,False
+Tomato_Early_blight_leaf/ebleafb.jpg,Early Blight,Early Blight,0.42746773,True
+Tomato_Early_blight_leaf/halleck_tomato_earlyblight__inline-half.jpg,Early Blight,Early Blight,0.6095846,True
+Tomato_Early_blight_leaf/images.jpg,Early Blight,Early Blight,0.8643453,True
+Tomato_Early_blight_leaf/spotonleaf1.jpg,Early Blight,Late Blight,0.8153727,False
+Tomato_Early_blight_leaf/tomato-blight-early-leaf.jpg,Early Blight,Late Blight,0.9677337,False
+Tomato_Early_blight_leaf/tomatoblight.jpg,Early Blight,Early Blight,0.71757895,True
+Tomato_Early_blight_leaf/tomatoearlyblight.jpg,Early Blight,Septoria Leaf Spot,0.5876559,False
+Tomato_leaf_late_blight/4621c.jpg,Late Blight,Late Blight,0.98062056,True
+Tomato_leaf_late_blight/4624s.jpg,Late Blight,Late Blight,0.880514,True
+Tomato_leaf_late_blight/5816170621_e1cce08736_z.jpg,Late Blight,Late Blight,0.98357266,True
+Tomato_leaf_late_blight/6-13lateblightleavesMARY_jpg.rf.1114a350a3d07eb0c4f5a4cdcbbe82ed.jpg,Late Blight,Late Blight,0.5947724,True
+Tomato_leaf_late_blight/8140cs.jpg,Late Blight,Late Blight,0.72889906,True
+Tomato_leaf_late_blight/924977LateBlightLeaf.jpg,Late Blight,Late Blight,0.7968502,True
+Tomato_leaf_late_blight/August-17-2012-Supplemental-6.jpg,Late Blight,Late Blight,0.970439,True
+Tomato_leaf_late_blight/Fig.%2014_opta.jpg,Late Blight,Late Blight,0.7825461,True
+Tomato_leaf_late_blight/Gls35.jpg,Late Blight,Late Blight,0.7743135,True
+Tomato_leaf_late_blight/Gls45.jpg,Late Blight,Late Blight,0.6418656,True
+Tomato_leaf_late_blight/Gls5.JPG,Late Blight,Late Blight,0.8831845,True
+Tomato_leaf_late_blight/Gls70_change_90.jpg,Late Blight,Septoria Leaf Spot,0.6048777,False
+Tomato_leaf_late_blight/Gls75.jpg,Late Blight,Late Blight,0.87695354,True
+Tomato_leaf_late_blight/Gls78.JPG,Late Blight,Late Blight,0.6636537,True
+Tomato_leaf_late_blight/Gls79.JPG,Late Blight,Late Blight,0.9014371,True
+Tomato_leaf_late_blight/Gls80_change_90.jpg,Late Blight,Late Blight,0.8708496,True
+Tomato_leaf_late_blight/IMG-20240812-WA0237.jpg,Late Blight,Septoria Leaf Spot,0.51916,False
+Tomato_leaf_late_blight/IMG20251102153828.jpg,Late Blight,Early Blight,0.4945725,False
+Tomato_leaf_late_blight/IMG_1526.jpg,Late Blight,Late Blight,0.86521643,True
+Tomato_leaf_late_blight/IMG_20251102_155132.jpg,Late Blight,Late Blight,0.7736897,True
+Tomato_leaf_late_blight/IMG_20251102_155447.jpg,Late Blight,Early Blight,0.45980242,False
+Tomato_leaf_late_blight/IMG_20251102_155822.jpg,Late Blight,Late Blight,0.8460775,True
+Tomato_leaf_late_blight/IMG_20251102_160928.jpg,Late Blight,Late Blight,0.79466444,True
+Tomato_leaf_late_blight/IMG_20251102_161026.jpg,Late Blight,Early Blight,0.5703817,False
+Tomato_leaf_late_blight/IMG_20251102_161536.jpg,Late Blight,Late Blight,0.7101779,True
+Tomato_leaf_late_blight/IMG_20251102_161541.jpg,Late Blight,Late Blight,0.56684446,True
+Tomato_leaf_late_blight/IMG_4182.JPG.jpg,Late Blight,Late Blight,0.60938245,True
+Tomato_leaf_late_blight/IMG_5808_jpg.rf.9de5af872dd2e7a58b115c4826fb18d4.jpg,Late Blight,Late Blight,0.9217134,True
+Tomato_leaf_late_blight/IMG_5813.jpg,Late Blight,Late Blight,0.9579655,True
+Tomato_leaf_late_blight/LB-2-225x300.jpg,Late Blight,Late Blight,0.83816355,True
+Tomato_leaf_late_blight/LB_ (1).jpg,Late Blight,Late Blight,0.9890525,True
+Tomato_leaf_late_blight/LB_ (277).JPG,Late Blight,Late Blight,0.79297376,True
+Tomato_leaf_late_blight/LB_ (319).JPG,Late Blight,Late Blight,0.7945402,True
+Tomato_leaf_late_blight/LB_ (353).JPG,Late Blight,Late Blight,0.99689484,True
+Tomato_leaf_late_blight/LB_ (354).JPG,Late Blight,Late Blight,0.9742261,True
+Tomato_leaf_late_blight/LB_ (360).JPG,Late Blight,Late Blight,0.48733842,True
+Tomato_leaf_late_blight/LB_ (361).JPG,Late Blight,Late Blight,0.9592776,True
+Tomato_leaf_late_blight/LB_ (366).JPG,Late Blight,Late Blight,0.9890786,True
+Tomato_leaf_late_blight/LB_ (369).jpg,Late Blight,Late Blight,0.9858283,True
+Tomato_leaf_late_blight/LB_ (372).jpg,Late Blight,Late Blight,0.98352975,True
+Tomato_leaf_late_blight/LB_ (387).jpg,Late Blight,Late Blight,0.9888898,True
+Tomato_leaf_late_blight/LBleaf2INIA_0.jpg,Late Blight,Late Blight,0.90028095,True
+Tomato_leaf_late_blight/Late-Blight-56a34bc55f9b58b7d0d15210_jpg.rf.034b4a46ee6c29d40c358a6b3b6ea22d.jpg,Late Blight,Late Blight,0.99435174,True
+Tomato_leaf_late_blight/Late-Blight-A_jpg.rf.404bd45f3ea0a9664009b604aa4f0130.jpg,Late Blight,Late Blight,0.9651303,True
+Tomato_leaf_late_blight/Late-Blight-on-Tomato-4JDill.jpg,Late Blight,Late Blight,0.9689427,True
+Tomato_leaf_late_blight/Late-blight-foliar-leasion-on-tomato.jpg,Late Blight,Late Blight,0.8733418,True
+Tomato_leaf_late_blight/Late-blight-on-a-tomato-leaf.jpg,Late Blight,Late Blight,0.98118573,True
+Tomato_leaf_late_blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2.jpg,Late Blight,Late Blight,0.84860593,True
+Tomato_leaf_late_blight/Late-blight-tomato-leaf-VikramBisht-MBag.jpg,Late Blight,Late Blight,0.9749439,True
+Tomato_leaf_late_blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,Late Blight,Late Blight,0.9786945,True
+Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q.jpg,Late Blight,Late Blight,0.6946445,True
+Tomato_leaf_late_blight/LateBlightLeaf.jpg,Late Blight,Late Blight,0.80777735,True
+Tomato_leaf_late_blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg,Late Blight,Late Blight,0.94145745,True
+Tomato_leaf_late_blight/Lateblight_jpg.rf.8edd47a7a725047f37d3023b985615ec.jpg,Late Blight,Early Blight,0.47509027,False
+Tomato_leaf_late_blight/Lb11.JPG,Late Blight,Late Blight,0.97587353,True
+Tomato_leaf_late_blight/Lb51_change_90.jpg,Late Blight,Late Blight,0.87291116,True
+Tomato_leaf_late_blight/Lb52.JPG,Late Blight,Late Blight,0.9833898,True
+Tomato_leaf_late_blight/Lb57_change_90.jpg,Late Blight,Late Blight,0.97455716,True
+Tomato_leaf_late_blight/Lb59_change_180.jpg,Late Blight,Late Blight,0.9099306,True
+Tomato_leaf_late_blight/Lb67_change_90.jpg,Late Blight,Late Blight,0.97837603,True
+Tomato_leaf_late_blight/Lb69.JPG,Late Blight,Late Blight,0.72857034,True
+Tomato_leaf_late_blight/Lb76_lower.jpg,Late Blight,Late Blight,0.50912976,True
+Tomato_leaf_late_blight/Lb77.JPG,Late Blight,Late Blight,0.7304845,True
+Tomato_leaf_late_blight/Lb87_change_90.jpg,Late Blight,Late Blight,0.93413883,True
+Tomato_leaf_late_blight/Lb8_change_270.jpg,Late Blight,Late Blight,0.9325425,True
+Tomato_leaf_late_blight/Lb96_change_90.jpg,Late Blight,Late Blight,0.81831384,True
+Tomato_leaf_late_blight/Lb97.JPG,Late Blight,Late Blight,0.92645496,True
+Tomato_leaf_late_blight/Lb98_change_90.jpg,Late Blight,Late Blight,0.92259854,True
+Tomato_leaf_late_blight/Leaf-2Bsymptoms-2BMDA_jpg.rf.39b220104d04636fad4f5aae043826cb.jpg,Late Blight,Early Blight,0.57758707,False
+Tomato_leaf_late_blight/ToamtoLateBlight3-Version-3-oohvze.jpg,Late Blight,Late Blight,0.9864797,True
+Tomato_leaf_late_blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg,Late Blight,Late Blight,0.9634343,True
+Tomato_leaf_late_blight/Tomato_Blight_Leaves.JPG.jpg,Late Blight,Late Blight,0.9330815,True
+Tomato_leaf_late_blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,Late Blight,Late Blight,0.8627279,True
+Tomato_leaf_late_blight/gardening-moisture-lateblight-tomato-leaf.jpg,Late Blight,Late Blight,0.9001638,True
+Tomato_leaf_late_blight/late-blight-TomC2-10.jpg,Late Blight,Late Blight,0.56105936,True
+Tomato_leaf_late_blight/late-blight-leaves_jpg.rf.65d0be6c33fdefb7b0846cf58b09cd6a.jpg,Late Blight,Late Blight,0.9407495,True
+Tomato_leaf_late_blight/late-blight-tomato.jpg,Late Blight,Late Blight,0.8593686,True
+Tomato_leaf_late_blight/late_blight_tomato_leaf.jpg,Late Blight,Late Blight,0.9276635,True
+Tomato_leaf_late_blight/late_blight_tomato_leaf1x1200.jpg,Late Blight,Late Blight,0.9436666,True
+Tomato_leaf_late_blight/late_blight_tomato_leaf4x1200_jpg.rf.28fa84b6e9cf0f64bf101d64024d631e.jpg,Late Blight,Late Blight,0.766484,True
+Tomato_leaf_late_blight/late_blight_tomato_leaf5x12001.jpg,Late Blight,Late Blight,0.99674183,True
+Tomato_leaf_late_blight/late_blight_tomato_leaf_.jpg,Late Blight,Late Blight,0.95371336,True
+Tomato_leaf_late_blight/late_blight_tomato_leaf_sporex1200.jpg,Late Blight,Late Blight,0.9239016,True
+Tomato_leaf_late_blight/late_blight_tomato_transplant2x1200.jpg,Late Blight,Late Blight,0.79651177,True
+Tomato_leaf_late_blight/late_jpg.rf.f64883c6ac50eb4f477851ddc23305e8.jpg,Late Blight,Late Blight,0.7953198,True
+Tomato_leaf_late_blight/lateblight8_jpg.rf.ed3080de5a06831f5546e3ea3d9ff7a3.jpg,Late Blight,Late Blight,0.8873826,True
+Tomato_leaf_late_blight/lateblightTom_lesion.jpg,Late Blight,Late Blight,0.70013255,True
+Tomato_leaf_late_blight/lateblightTom_lesion3.jpg,Late Blight,Late Blight,0.9666104,True
+Tomato_leaf_late_blight/lb7_l_jpg.rf.2d03090b83ffe2e7ff5bb09c3d4fa293.jpg,Late Blight,Late Blight,0.98488694,True
+Tomato_leaf_late_blight/lb_leaf_lesions2x1200.jpg,Late Blight,Late Blight,0.86387366,True
+Tomato_leaf_late_blight/lb_leaf_lesions3x1200.jpg,Late Blight,Late Blight,0.8248884,True
+Tomato_leaf_late_blight/lb_leaf_lesions4x1200.jpg,Late Blight,Late Blight,0.9269086,True
+Tomato_leaf_late_blight/lbleaf.jpg,Late Blight,Late Blight,0.8691884,True
+Tomato_leaf_late_blight/photo-2.jpg,Late Blight,Late Blight,0.90763366,True
+Tomato_leaf_late_blight/symptoms_of_late_blight_0.jpg,Late Blight,Late Blight,0.8729951,True
+Tomato_leaf_late_blight/tomato-late-blight-conn-2015-137c.jpg,Late Blight,Late Blight,0.85838056,True
+Tomato_leaf_late_blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,Late Blight,Late Blight,0.93949133,True
+Tomato_leaf_late_blight/tomato-late-blight-leaf-61-3x32.jpg,Late Blight,Late Blight,0.8608744,True
+Tomato_leaf_late_blight/tomato_D33a-Late-blight-015-OMAFHRT_zoom.jpg,Late Blight,Late Blight,0.94132626,True
+Tomato_leaf_late_blight/tomato_late-blight_01_zoom.jpg,Late Blight,Late Blight,0.82366467,True
+Tomato_leaf_late_blight/tomato_late-blight_03_zoom.jpg,Late Blight,Late Blight,0.7765607,True
+Tomato_leaf_late_blight/tomato_late-blight_04_zoom.jpg,Late Blight,Late Blight,0.82294905,True
+Tomato_leaf_late_blight/tomato_late-blight_05_zoom.jpg,Late Blight,Late Blight,0.6345461,True
+Tomato_Septoria_leaf_spot/1058_0.jpeg_itok=OQkdtxgv.jpg,Septoria Leaf Spot,Early Blight,0.75258404,False
+Tomato_Septoria_leaf_spot/128110613-56a6d3633df78cf7729070ad.jpg,Septoria Leaf Spot,Early Blight,0.6869139,False
+Tomato_Septoria_leaf_spot/12July_mwnews_3-C.jpg,Septoria Leaf Spot,Late Blight,0.5562469,False
+Tomato_Septoria_leaf_spot/140714+%2811%29.JPG.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6684624,True
+Tomato_Septoria_leaf_spot/1723454505812.jpg,Septoria Leaf Spot,Late Blight,0.5246753,False
+Tomato_Septoria_leaf_spot/1723454507354.jpg,Septoria Leaf Spot,Early Blight,0.6423489,False
+Tomato_Septoria_leaf_spot/1723454507465.jpg,Septoria Leaf Spot,Early Blight,0.6763759,False
+Tomato_Septoria_leaf_spot/1723454507962.jpg,Septoria Leaf Spot,Early Blight,0.48119494,False
+Tomato_Septoria_leaf_spot/1b.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9142936,True
+Tomato_Septoria_leaf_spot/1c421500ddd390c90596ad2cf12d5429.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6640112,True
+Tomato_Septoria_leaf_spot/20809116-standard.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9296709,True
+Tomato_Septoria_leaf_spot/4853086777_bc41d29801.jpg,Septoria Leaf Spot,Late Blight,0.7512328,False
+Tomato_Septoria_leaf_spot/49-Septoria-leaf-spot.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7522771,True
+Tomato_Septoria_leaf_spot/5008922249_880e15c21f.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8954849,True
+Tomato_Septoria_leaf_spot/5454635393351680.jpeg.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.88311476,True
+Tomato_Septoria_leaf_spot/5775225744523264.jpeg.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6091509,True
+Tomato_Septoria_leaf_spot/5866245865865216.jpeg.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5501102,True
+Tomato_Septoria_leaf_spot/5c77186a4ea326e5495c9d03cd89ce16.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9312019,True
+Tomato_Septoria_leaf_spot/6+1+09+019.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9746787,True
+Tomato_Septoria_leaf_spot/6078710516023296.jpeg.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9581265,True
+Tomato_Septoria_leaf_spot/6242739939180544.jpeg.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8497172,True
+Tomato_Septoria_leaf_spot/6336392950972416.jpeg.jpg,Septoria Leaf Spot,Early Blight,0.81174076,False
+Tomato_Septoria_leaf_spot/66e7583ebe11cf0bd06435e4167bd4fd.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7946227,True
+Tomato_Septoria_leaf_spot/71c944d61b08f6373a9a38d3c250cb2e_jpg.rf.a329e53178be5dc3b85f3a36074cfae7.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.43542758,True
+Tomato_Septoria_leaf_spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9224856,True
+Tomato_Septoria_leaf_spot/FS547-4-big.jpg,Septoria Leaf Spot,Early Blight,0.6942351,False
+Tomato_Septoria_leaf_spot/Gls1.jpg,Septoria Leaf Spot,Late Blight,0.4411759,False
+Tomato_Septoria_leaf_spot/Gls11_mirror_vertical.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.78036326,True
+Tomato_Septoria_leaf_spot/Gls29.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5203452,True
+Tomato_Septoria_leaf_spot/Gls32_mirror_vertical.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.37455523,True
+Tomato_Septoria_leaf_spot/Gls36.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.47761843,True
+Tomato_Septoria_leaf_spot/Gls37.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.72592175,True
+Tomato_Septoria_leaf_spot/Gls37_change_90.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8321469,True
+Tomato_Septoria_leaf_spot/Gls38.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.49664605,True
+Tomato_Septoria_leaf_spot/Gls41.jpg,Septoria Leaf Spot,Early Blight,0.843499,False
+Tomato_Septoria_leaf_spot/Gls46.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.86899215,True
+Tomato_Septoria_leaf_spot/Gls47.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.72512066,True
+Tomato_Septoria_leaf_spot/Gls6.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.953772,True
+Tomato_Septoria_leaf_spot/Gls7.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5952301,True
+Tomato_Septoria_leaf_spot/Gls81.JPG,Septoria Leaf Spot,Early Blight,0.6030937,False
+Tomato_Septoria_leaf_spot/Gls82.JPG,Septoria Leaf Spot,Septoria Leaf Spot,0.7859728,True
+Tomato_Septoria_leaf_spot/IMG-20240728-WA0069.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8927001,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0141.jpg,Septoria Leaf Spot,Early Blight,0.6274073,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0143.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.50385225,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0147.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5180558,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0159.jpg,Septoria Leaf Spot,Early Blight,0.5173221,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0171.jpg,Septoria Leaf Spot,Early Blight,0.7169623,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0185.jpg,Septoria Leaf Spot,Early Blight,0.6745066,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0203.jpg,Septoria Leaf Spot,Early Blight,0.901634,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0205.jpg,Septoria Leaf Spot,Late Blight,0.74039674,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0207.jpg,Septoria Leaf Spot,Early Blight,0.5996637,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0211.jpg,Septoria Leaf Spot,Late Blight,0.53459156,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0213.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.39618665,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0215.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.69564223,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0226.jpg,Septoria Leaf Spot,Early Blight,0.684725,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0247.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.49599344,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0257.jpg,Septoria Leaf Spot,Late Blight,0.44393846,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0259.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5793808,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0263.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.77319026,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0297.jpg,Septoria Leaf Spot,Early Blight,0.5034086,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0323.jpg,Septoria Leaf Spot,Late Blight,0.5313495,False
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0363.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.59010035,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0377.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.4980226,True
+Tomato_Septoria_leaf_spot/IMG-20240812-WA0409.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.63644767,True
+Tomato_Septoria_leaf_spot/IMG_0312_original.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.727328,True
+Tomato_Septoria_leaf_spot/IMG_0634.jpeg,Septoria Leaf Spot,Septoria Leaf Spot,0.6623007,True
+Tomato_Septoria_leaf_spot/IMG_0863_1500x1500%253E.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.96383536,True
+Tomato_Septoria_leaf_spot/IMG_3175.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9249316,True
+Tomato_Septoria_leaf_spot/IMG_4452_1500x1500%253E.JPG_1407883119.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5420356,True
+Tomato_Septoria_leaf_spot/IMG_6433-300x225.jpg,Septoria Leaf Spot,Early Blight,0.6082249,False
+Tomato_Septoria_leaf_spot/Leaf%20spot.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6129693,True
+Tomato_Septoria_leaf_spot/Picture2.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5046199,True
+Tomato_Septoria_leaf_spot/SS_ (30).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5063712,True
+Tomato_Septoria_leaf_spot/SS_ (31).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8965408,True
+Tomato_Septoria_leaf_spot/SS_ (34).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.723319,True
+Tomato_Septoria_leaf_spot/SS_ (36).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.77943367,True
+Tomato_Septoria_leaf_spot/SS_ (44).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.94141847,True
+Tomato_Septoria_leaf_spot/SS_ (47).jpg,Septoria Leaf Spot,Early Blight,0.7580458,False
+Tomato_Septoria_leaf_spot/SS_ (51).jpg,Septoria Leaf Spot,Early Blight,0.61738044,False
+Tomato_Septoria_leaf_spot/SS_ (52).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6628107,True
+Tomato_Septoria_leaf_spot/SS_ (53).jpg,Septoria Leaf Spot,Late Blight,0.47484684,False
+Tomato_Septoria_leaf_spot/SS_ (9).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9541457,True
+Tomato_Septoria_leaf_spot/SS_ (962).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9734162,True
+Tomato_Septoria_leaf_spot/SS_ (963).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9354779,True
+Tomato_Septoria_leaf_spot/SS_ (968).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8572388,True
+Tomato_Septoria_leaf_spot/SS_ (969).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.63868403,True
+Tomato_Septoria_leaf_spot/SS_ (970)1.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.4845985,True
+Tomato_Septoria_leaf_spot/SS_ (974).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7260213,True
+Tomato_Septoria_leaf_spot/SS_ (974)1.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8587919,True
+Tomato_Septoria_leaf_spot/SS_ (975)1.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.68382835,True
+Tomato_Septoria_leaf_spot/SS_ (976).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.79064447,True
+Tomato_Septoria_leaf_spot/SS_ (977)1.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9362262,True
+Tomato_Septoria_leaf_spot/SS_ (977)3.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.90712434,True
+Tomato_Septoria_leaf_spot/SS_ (981).jpg,Septoria Leaf Spot,Late Blight,0.5215213,False
+Tomato_Septoria_leaf_spot/SS_ (986).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.73230904,True
+Tomato_Septoria_leaf_spot/SS_ (987).jpg,Septoria Leaf Spot,Early Blight,0.53339434,False
+Tomato_Septoria_leaf_spot/SS_ (990).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9145633,True
+Tomato_Septoria_leaf_spot/SS_ (993).jpg,Septoria Leaf Spot,Early Blight,0.6841426,False
+Tomato_Septoria_leaf_spot/SS_ (994).jpg,Septoria Leaf Spot,Early Blight,0.68657666,False
+Tomato_Septoria_leaf_spot/SS_ (995).jpg,Septoria Leaf Spot,Early Blight,0.53493005,False
+Tomato_Septoria_leaf_spot/Sept9-300x225.jpg,Septoria Leaf Spot,Early Blight,0.7477826,False
+Tomato_Septoria_leaf_spot/Septoria-461x346.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5449792,True
+Tomato_Septoria_leaf_spot/Septoria-Leaf-Spot (1).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.58462423,True
+Tomato_Septoria_leaf_spot/Septoria-Leaf-Spot.jpg,Septoria Leaf Spot,Early Blight,0.8812834,False
+Tomato_Septoria_leaf_spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6371621,True
+Tomato_Septoria_leaf_spot/SeptoriaLeaf_T3.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.44186112,True
+Tomato_Septoria_leaf_spot/Septoria_Leaf_Spot_of_Tomato186.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6815778,True
+Tomato_Septoria_leaf_spot/Septoria_Leaf_Spot_of_Tomato2241-450x300.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.79022574,True
+Tomato_Septoria_leaf_spot/Septoria_tomato_Margaret%20B_p8170755_0002_25004.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7255796,True
+Tomato_Septoria_leaf_spot/Tom_Sept1.jpg,Septoria Leaf Spot,Early Blight,0.6583553,False
+Tomato_Septoria_leaf_spot/Tomato+leaf+spot2.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.91193646,True
+Tomato_Septoria_leaf_spot/Tomato-Plant-with-Septoria-Leaf-Spot.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.61101663,True
+Tomato_Septoria_leaf_spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG_1472858324.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7561091,True
+Tomato_Septoria_leaf_spot/Tomato_Septoria_Leaf_Spot.jpg,Septoria Leaf Spot,Early Blight,0.75478315,False
+Tomato_Septoria_leaf_spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8226631,True
+Tomato_Septoria_leaf_spot/bed-4-tomatoes-23jun13.jpg,Septoria Leaf Spot,Early Blight,0.8170827,False
+Tomato_Septoria_leaf_spot/bigseptoria01.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.54506445,True
+Tomato_Septoria_leaf_spot/closeup-of-tomato-leaf-y4af51-1024x768.jpg,Septoria Leaf Spot,Early Blight,0.5486211,False
+Tomato_Septoria_leaf_spot/eb56b488e349c2de423ab6afbcc4bd5b_jpg.rf.55285dbd0f68011aa303f772d65a0a4d.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8802679,True
+Tomato_Septoria_leaf_spot/file96924.jpg,Septoria Leaf Spot,Early Blight,0.9225395,False
+Tomato_Septoria_leaf_spot/gn201410308259997ar-jpg.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5831367,True
+Tomato_Septoria_leaf_spot/image (1).jpg,Septoria Leaf Spot,Early Blight,0.8145296,False
+Tomato_Septoria_leaf_spot/images (1).jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8087798,True
+Tomato_Septoria_leaf_spot/leafspot-5aba8283642dca003687f6fa.jpg,Septoria Leaf Spot,Late Blight,0.700166,False
+Tomato_Septoria_leaf_spot/septoria+leaf+spota.jpg,Septoria Leaf Spot,Early Blight,0.53286934,False
+Tomato_Septoria_leaf_spot/septoria-leaf-spot-on-tomato-1.jpg,Septoria Leaf Spot,Late Blight,0.45901456,False
+Tomato_Septoria_leaf_spot/septoria-leaf-spot-tomato-1.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7104689,True
+Tomato_Septoria_leaf_spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6753968,True
+Tomato_Septoria_leaf_spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.58225495,True
+Tomato_Septoria_leaf_spot/septoria3.jpg,Septoria Leaf Spot,Early Blight,0.6589509,False
+Tomato_Septoria_leaf_spot/septoria5.jpg,Septoria Leaf Spot,Early Blight,0.47867233,False
+Tomato_Septoria_leaf_spot/septoria_leaf_spot_of_tomato-1500x750.jpg,Septoria Leaf Spot,Early Blight,0.8103185,False
+Tomato_Septoria_leaf_spot/septoria_tom_leaves1x1200.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.7656627,True
+Tomato_Septoria_leaf_spot/septoria_tomato.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.79046565,True
+Tomato_Septoria_leaf_spot/septorialeafspot.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6233005,True
+Tomato_Septoria_leaf_spot/tomato-badleaves.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.5163547,True
+Tomato_Septoria_leaf_spot/tomato-plant-is-infected-with-septoria-leaf-spot.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.76664954,True
+Tomato_Septoria_leaf_spot/tomato-septoria-3.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.47795287,True
+Tomato_Septoria_leaf_spot/tomato-septoria-5.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.6092051,True
+Tomato_Septoria_leaf_spot/tomato-septoria-leaf-spot-.jpg,Septoria Leaf Spot,Early Blight,0.84952074,False
+Tomato_Septoria_leaf_spot/tomato-septoria-leaf-spot.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.94530123,True
+Tomato_Septoria_leaf_spot/tomato_leaves_300x300%2523.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8772129,True
+Tomato_Septoria_leaf_spot/tomato_plants_1_original.JPG_1407178095.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.8826012,True
+Tomato_Septoria_leaf_spot/tomato_septoria_05_zoom.jpg,Septoria Leaf Spot,Late Blight,0.44349104,False
+Tomato_Septoria_leaf_spot/tomatoes_002_full_width.jpg,Septoria Leaf Spot,Early Blight,0.8760182,False
+Tomato_Septoria_leaf_spot/unnamed.jpg,Septoria Leaf Spot,Septoria Leaf Spot,0.9145323,True
+Tomato_Septoria_leaf_spot/web1_copy_tomato-septoria-leaf-spot4.jpg,Septoria Leaf Spot,Early Blight,0.43702066,False

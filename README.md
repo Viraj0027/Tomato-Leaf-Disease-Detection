@@ -1,128 +1,175 @@
 # Tomato Leaf Disease Detection
 
-I trained a model to tell three tomato leaf diseases apart from a photo: **Early Blight**, **Late Blight** and **Septoria Leaf Spot**. Then I tested it on field photos from a completely different source.
+This project classifies tomato leaf photos into three diseases: **Early Blight**, **Late Blight** and **Septoria Leaf Spot**. It is tested on field photos from a different dataset than the training photos.
 
-It scored **94.5%** on lab-style validation photos and only **50.3%** on field photos. With three classes, random guessing would give about 33%, so it has learned something, but it is not good enough to use on a real farm. Most of this README is about why.
+**Main result:** the first model scored 94.5% on PlantVillage validation photos but only 51.4% on field photos. After adding 145 field-style training photos, stronger image changes and a newer network, field accuracy rose to **68.7%** on the same photos. It is still a learning prototype and not reliable enough for farm use.
 
-The one-page note is here: [PDF](docs/Tomato_Leaf_Disease_Report.pdf) / [Word](docs/Tomato_Leaf_Disease_Report.docx)
+**[Open the live demo in Google Colab](https://colab.research.google.com/github/Viraj0027/Tomato-Leaf-Disease-Detection/blob/main/notebooks/Live_Demo.ipynb)** · One-page report: [PDF](docs/Tomato_Leaf_Disease_Report.pdf) / [Word](docs/Tomato_Leaf_Disease_Report.docx)
 
-## The data
+## Results
 
-| | Used for | Early Blight | Late Blight | Septoria | Total |
-|---|---|---|---|---|---|
-| PlantVillage | Training | 785 | 1534 | 1434 | 3753 |
-| PlantVillage | Validation | 215 | 375 | 337 | 927 |
-| Pakistan dataset | Field test only | 120 | 120 | 120 | 360 |
+| Test | Photos | First model | Improved model |
+|---|---:|---:|---:|
+| PlantVillage validation | 927 | 94.5% | 92.2% |
+| **Field: raw photos, cleaned (main test)** | 358 | 51.4% | **68.7%** |
+| Field: raw photos | 427 | 48.5% | 66.0% |
+| Field: augmented test folder (original experiment) | 360 | 50.3% | 60.0% |
 
-PlantVillage photos show one leaf on a plain background. The field photos have hands, soil, shadows and overlapping leaves. You can see the difference here, with training photos on top and field photos below:
+Recall on the main test (the share of each disease's photos that the model got right):
 
-![Training photos compared with field photos](results/lab_vs_field_samples.png)
+| Disease | First model | Improved model |
+|---|---:|---:|
+| Early Blight | 46.3% | 50.9% |
+| Late Blight | 86.4% | 93.2% |
+| Septoria Leaf Spot | 30.6% | 64.6% |
 
-The field photos were never used for training or for choosing the model. I also compared file hashes to make sure no field image was an exact copy of a PlantVillage one, and found none.
+Septoria improved most. Early Blight is now the weakest class and is often mistaken for Late Blight:
 
-## What I did
+![Confusion matrix of the improved model on cleaned field photos](results/improved/raw_field_test_clean/confusion_matrix.png)
 
-1. Split PlantVillage using its published train/test lists, and used the test list as my validation set.
-2. Resized the images to 224 × 224 and added random flips, rotation, zoom and contrast during training.
-3. Used class weights, because Early Blight has about half as many photos as the other two.
-4. Took MobileNetV2 pretrained on ImageNet, froze it, and trained a small classifier on top. Best validation accuracy: **91.48%**.
-5. Unfroze the last 30 layers (keeping batch normalisation frozen) and fine-tuned with a much smaller learning rate. Validation accuracy went up to **94.50%**.
-6. Ran the final model on the 360 field photos.
+Some photos the improved model got wrong:
 
-I trained it in Google Colab on a free GPU.
+![Wrong predictions of the improved model on field photos](results/improved/raw_field_test_clean/mistakes.png)
 
-## Results on field photos
+### How the improved model was chosen
 
-**181 correct, 179 wrong.**
+Versions were compared on the 145 PlantDoc training photos, each time scoring photos that version had not trained on. The field test photos were not used for this choice, and the chosen model was tested on them once.
 
-| Disease | Correct | Precision | Recall | F1 |
-|---|---|---|---|---|
-| Early Blight | 53 / 120 | 50.0% | 44.2% | 46.9% |
-| Late Blight | 111 / 120 | 46.8% | 92.5% | 62.2% |
-| Septoria Leaf Spot | 17 / 120 | 100% | 14.2% | 24.8% |
+| Version | Accuracy on held-out PlantDoc photos |
+|---|---:|
+| First model | 56.6% |
+| EfficientNetB0, PlantVillage only, stronger image changes | 62.1% |
+| MobileNetV2 with PlantDoc photos | 76.6% |
+| **EfficientNetB0 with PlantDoc photos (chosen)** | **82.8%** |
 
-<img src="results/field_confusion_matrix.png" alt="Confusion matrix for the field test" width="560">
+### Overlap between the datasets
 
-### What worked
+PlantDoc and the field test dataset share many photos. Of 348 PlantDoc photos, 201 matched or closely resembled a test photo, so they were left out of training (`src/make_field_train.py`). Two more had contradictory file names. Without this step the test score would have been misleadingly high.
 
-- Transfer learning worked well on PlantVillage, even with a small model and only 10 epochs per stage.
-- Fine-tuning helped: about 3 percentage points more on validation.
+The improvement is larger on test photos that also appear in PlantDoc (49.7% to 74.1%, 185 photos) than on the others (53.2% to 63.0%, 173 photos). The first group looks more like the new training photos, even though none of those exact photos were used.
 
-### What didn't work, and why
+### Why there are three field tests
 
-- **It says "Late Blight" far too often.** It gave that answer for 237 of the 360 photos. So the 92.5% recall for Late Blight looks better than it is: when the model says Late Blight, it is right less than half the time.
-- **It misses most Septoria.** It found only 17 of 120. My best guess is that the small Septoria spots are clear in a close-up of one leaf, but get lost in a busy field photo resized to 224 × 224.
-- **It is confident even when it is wrong.** 105 of the 179 wrong answers had a confidence of 90% or more, so the confidence score can't be trusted on field photos.
+- The first test used the dataset's `Augmented Dataset/test` folder. Its 360 files are edited copies of only about 97 photos (estimated from file names), so it is less varied than it looks.
+- The raw folder has 427 original files for these three diseases, so it is a fairer test.
+- The raw folder still has repeated files, and some photos are filed under two diseases or have a file name that mentions another disease or crop. The cleaned test removes 69 files: 46 with contradictory labels and 23 extra copies.
+- The cleaning rules use only file contents and file names, not model predictions. They are in `clean_field_images()` in `src/preprocess.py`. No plant expert checked the labels, so some errors probably remain.
 
-I think the main reason is domain shift: the model learned from clean, single-leaf photos and was then tested on something that looks very different. I haven't run an experiment to prove it.
+## Quick start in Google Colab
 
-### A few it got wrong
+No installation or GPU is needed.
 
-![Field photos the model misclassified](results/misclassified_images.png)
+1. Open [`notebooks/Live_Demo.ipynb` in Colab](https://colab.research.google.com/github/Viraj0027/Tomato-Leaf-Disease-Detection/blob/main/notebooks/Live_Demo.ipynb).
+2. Choose **Runtime → Run all**. The code and model are downloaded from this repository.
+3. At step 5 of the notebook, click **Choose Files** and pick tomato leaf photos (JPG or PNG).
 
-Every field prediction is in [`results/field_predictions.csv`](results/field_predictions.csv).
+| Notebook | What it is for |
+|---|---|
+| `notebooks/Live_Demo.ipynb` | Runs the improved model on new photos |
+| `notebooks/Tomato_Leaf_Disease_Classification.ipynb` | Original Colab training run of the first model |
 
-## Problems with the field test set
+## Steps to run on your own computer
 
-- **The 360 photos are not 360 different photos.** I used the test folder from the dataset's "Augmented" version. Going by the file names, it has 101 original photos and 259 edited copies of them. On the 101 originals alone, the model gets 53 right (52.5%), so the conclusion stays the same, but the test is smaller than it looks.
-- **Some labels look doubtful.** A few files in the Septoria folder have names like `tomato-early-blight-...`. One photo name also appears under both Early Blight and Late Blight. I left the labels as they came, so some "mistakes" may not be the model's fault. There are too few of these to explain the whole drop.
+These steps were tested on Windows with Python 3.11. Training is much faster on a GPU.
 
-## What I would do next
+**1. Install**
 
-1. Test on the dataset's raw photos instead of the augmented ones, after checking the labels.
-2. Add some field photos to training, making sure copies of the same photo never end up in both training and test.
-3. Crop to the leaf first, or use a larger input size, so small spots aren't lost.
-4. Add an "I'm not sure" option instead of always forcing one of three answers.
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
 
-## How to run it
+On Mac or Linux, use `source .venv/bin/activate` for the second line.
 
-You need a Google account. Everything runs in Colab.
+**2. Get the photos** (not needed for the demo or for predicting your own photos)
 
-1. Download the two datasets:
-   - [PlantVillage](https://huggingface.co/datasets/mohanty/PlantVillage): the colour images for the three tomato classes
-   - [Tomato Leaf Disease Classification Dataset in Pakistan](https://data.mendeley.com/datasets/3mbnb82mxd/2): from `Augmented Dataset/test`, the three folders listed below
-2. Arrange them like this and zip the `Dataset` folder as `Dataset.zip`:
+- **PlantVillage:** from [spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset), copy the three tomato folders below from `raw/color`.
+- **Field test photos:** download [Tomato Leaf Disease Classification Dataset in Pakistan](https://data.mendeley.com/datasets/3mbnb82mxd). Copy the contents of `Dataset (raw)` into `Field_Raw`. To repeat the original test, copy the contents of `Augmented Dataset/test` into `Field_Test`.
+- **PlantDoc** (only for training again): download [PlantDoc-Dataset](https://github.com/pratikkayal/PlantDoc-Dataset) and copy its `train` and `test` folders into `PlantDoc`.
 
-   ```
-   Dataset/
-   ├── PlantVillage/
-   │   ├── Tomato___Early_blight/
-   │   ├── Tomato___Late_blight/
-   │   └── Tomato___Septoria_leaf_spot/
-   └── Field_Test/
-       ├── Tomato_Early_Blight/
-       ├── Tomato_leaf_late_blight/
-       └── Tomato_septora_leaf_spot/
-   ```
+```
+Dataset/
+  PlantVillage/
+    Tomato___Early_blight/
+    Tomato___Late_blight/
+    Tomato___Septoria_leaf_spot/
+  Field_Raw/
+  Field_Test/
+  PlantDoc/
+```
 
-   (`septora` is how the original dataset spells it, and the code expects that.)
-3. Upload `Dataset.zip` to the top level of your Google Drive.
-4. Open [`notebooks/Tomato_Leaf_Disease_Classification.ipynb`](notebooks/Tomato_Leaf_Disease_Classification.ipynb) in Colab and choose **Runtime → Change runtime type → GPU**.
-5. Choose **Runtime → Run all** and allow access to Drive when asked.
+Folders for other classes, such as healthy leaves, are ignored.
 
-At the end it downloads a zip with the model, charts and predictions. Your numbers may differ slightly from mine. The images aren't in this repo because of their size. I used TensorFlow 2.22.0; the other packages are in `requirements.txt`.
+**3. Test the saved models on field photos**
 
-If you only want the trained model, it is in [`models/final_model.keras`](models/final_model.keras). It takes 224 × 224 RGB images with pixel values from 0 to 255, since the scaling is built in. The class order is in `models/class_names.json`.
+```
+python src/evaluate.py --field-dir Dataset/Field_Raw --clean --out outputs/raw_clean
+python src/evaluate.py --field-dir Dataset/Field_Raw --clean --model models/baseline_model.keras --out outputs/baseline
+```
 
-## What was ready-made and what I did
+**4. Predict your own photo**
+
+```
+python src/predict.py my_leaf.jpg
+```
+
+**5. Open the web demo (optional)**
+
+```
+python app.py
+```
+
+Then open the address it prints. Upload a photo or click one of the samples, which are labelled with the disease given in the dataset.
+
+The demo says "Not sure" when the top score is below 70%. That limit was picked by hand. On the main field test it caught 70 of 112 wrong answers, but it also hid 86 of 246 correct ones. Of the 202 photos it still answered, 79.2% were right.
+
+**6. Train again (optional)**
+
+```
+python src/make_field_train.py
+python src/train_improved.py
+```
+
+The first command picks the PlantDoc photos that are not in the test data. The new model is saved in `outputs/` and does not replace the saved one. Scores will vary a little between runs.
+
+`python src/train.py` trains the first model. Its original Colab run, with outputs, is in `notebooks/`.
+
+## How it works
+
+**First model** (`src/train.py`): MobileNetV2 with a new classifier, trained on 3,753 PlantVillage photos with light flips, rotation, zoom and contrast changes. The last 30 layers were then fine-tuned.
+
+**Improved model** (`src/train_improved.py`):
+1. Half of every training batch is PlantVillage and half is PlantDoc, with equal numbers of each disease.
+2. Photos are strongly cropped, turned, blurred and changed in light and colour, to imitate phone photos.
+3. A new classifier is trained on top of EfficientNetB0, then the later half of the network is fine-tuned with a smaller learning rate.
+4. Label smoothing discourages very high scores. Wrong answers scoring 95% or more fell from 78 to 1 on the main test.
+
+## Ready-made parts and what was built
 
 **Ready-made**
-- MobileNetV2 with ImageNet weights
-- TensorFlow/Keras, scikit-learn, pandas and matplotlib
-- Both datasets, and PlantVillage's published train/test split
+- MobileNetV2 and EfficientNetB0 with ImageNet weights, from Keras
+- TensorFlow/Keras, scikit-learn, pandas, Matplotlib and Gradio
+- PlantVillage photos and their published train/test split
+- PlantDoc photos (training) and the Pakistan field photo dataset (testing)
 
-**My work**
-- Choosing the crop, the diseases and a separate field dataset
-- The notebook: data pipeline, classifier head, two-stage training, field evaluation and error analysis
-- Running the experiments and checking the results
+**Built for this project**
+- Choice of crop, diseases and datasets
+- Data pipeline, classifier layers, two-stage training and field evaluation
+- Overlap check between the training and test photos
 
-**AI help**
-- I used ChatGPT for guidance while writing the notebook code.
-- I used Claude to organise this repo, draft this README and double-check the numbers against my saved predictions. That check is also where the repeated photos and doubtful labels came up.
+## Limits
 
-## Credits
+- The model always chooses one of three diseases. It cannot recognise a healthy leaf or any other disease.
+![Training photos (top) compared with field photos (bottom)](results/lab_vs_field_samples.png)
 
-- **PlantVillage:** Mohanty, Hughes and Salathé (2016), *Using Deep Learning for Image-Based Plant Disease Detection*, Frontiers in Plant Science. [doi:10.3389/fpls.2016.01419](https://doi.org/10.3389/fpls.2016.01419). Listed as CC BY-SA 3.0 on Hugging Face.
-- **Field photos:** Malik, Ali and Ali (2026), *Tomato Leaf Disease Classification Dataset in Pakistan*, Mendeley Data, V2. [doi:10.17632/3mbnb82mxd.2](https://doi.org/10.17632/3mbnb82mxd.2). CC BY 4.0.
+- PlantVillage photos have plain backgrounds, while field photos have hands, soil, shadows and many leaves. Adding field-style training photos helped a lot, which suggests this difference caused much of the first drop.
+- Many file names in the field dataset look like photos collected from websites, so they may not all come from farms in Pakistan.
+
+## Data sources
+
+- PlantVillage: Mohanty, Hughes and Salathé (2016), [doi:10.3389/fpls.2016.01419](https://doi.org/10.3389/fpls.2016.01419). Split files from [mohanty/PlantVillage](https://huggingface.co/datasets/mohanty/PlantVillage), licence CC BY-SA 3.0.
+- PlantDoc: Singh et al. (2020), [arXiv:1911.10317](https://arxiv.org/abs/1911.10317), [GitHub](https://github.com/pratikkayal/PlantDoc-Dataset), licence CC BY 4.0.
+- Field test photos: Malik, Ali and Ali (2026), Tomato Leaf Disease Classification Dataset in Pakistan, Mendeley Data, V2, [doi:10.17632/3mbnb82mxd.2](https://doi.org/10.17632/3mbnb82mxd.2), licence CC BY 4.0. The five photos in `examples/` are from this dataset.
 
 Made by Viraj Navasare

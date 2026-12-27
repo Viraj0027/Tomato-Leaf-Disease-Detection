@@ -1,0 +1,6 @@
+{
+  "backbone": "efficientnet",
+  "plantvillage_training_images": 3753,
+  "plantdoc_training_images": 145,
+  "plantvillage_validation_accuracy": 0.9223300970873787
+}
